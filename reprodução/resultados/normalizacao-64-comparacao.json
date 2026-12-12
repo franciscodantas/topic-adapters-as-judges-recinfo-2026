@@ -1,0 +1,25 @@
+﻿{
+    "start_remaining":  true,
+    "comparison":  [
+                       {
+                           "collection":  "dl19",
+                           "topics":  29,
+                           "recall_before":  0.23345412622238026,
+                           "recall_after":  0.98145442378932035,
+                           "precision_before":  0.83175045251846313,
+                           "precision_after":  0.72103851005948827,
+                           "f1_before":  0.331500436468371,
+                           "f1_after":  0.82337260451810113
+                       },
+                       {
+                           "collection":  "dl20",
+                           "topics":  28,
+                           "recall_before":  0.13174081720145686,
+                           "recall_after":  0.98161455563136513,
+                           "precision_before":  0.71258970509682384,
+                           "precision_after":  0.61292837773050579,
+                           "f1_before":  0.19948822472776687,
+                           "f1_after":  0.74104919284582138
+                       }
+                   ]
+}

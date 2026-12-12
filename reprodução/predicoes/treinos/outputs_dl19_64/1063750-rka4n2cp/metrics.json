@@ -1,0 +1,19 @@
+{
+  "collection": "dl19",
+  "query_id": "1063750",
+  "timestamp_utc": "2026-12-10T15:47:31.650637+00:00",
+  "requested_train_size": 64,
+  "train_size": 64,
+  "train_positives": 8,
+  "train_negatives": 56,
+  "test_size": 328,
+  "batch_size": 4,
+  "accumulate_batches": 16,
+  "persistent_train_workers": true,
+  "seed": 159410123,
+  "loss_test": 0.3474525809288025,
+  "accuracy": 0.24085365235805511,
+  "f1": 0.16161616146564484,
+  "precision": 0.8275862336158752,
+  "recall": 0.08955223858356476
+}

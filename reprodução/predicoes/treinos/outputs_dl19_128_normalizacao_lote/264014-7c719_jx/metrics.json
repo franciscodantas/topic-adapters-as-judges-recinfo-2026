@@ -1,0 +1,22 @@
+{
+  "collection": "dl19",
+  "query_id": "264014",
+  "timestamp_utc": "2026-12-11T04:04:21.501924+00:00",
+  "requested_train_size": 128,
+  "train_size": 128,
+  "train_positives": 16,
+  "train_negatives": 112,
+  "test_size": 254,
+  "batch_size": 4,
+  "accumulate_batches": 16,
+  "persistent_train_workers": true,
+  "seed": 159410123,
+  "loss_normalization": "effective_batch_weight_sum",
+  "reference_recall": 0.800000011920929,
+  "reference_split_verified": true,
+  "loss_test": 0.10295107960700989,
+  "accuracy": 0.8779527544975281,
+  "f1": 0.9234567880630493,
+  "precision": 0.8904761672019958,
+  "recall": 0.9589743614196777
+}

@@ -1,0 +1,17 @@
+{
+  "query_id": "583468",
+  "timestamp_utc": "2026-12-10T03:22:06.359382+00:00",
+  "requested_train_size": 128,
+  "train_size": 128,
+  "train_positives": 16,
+  "train_negatives": 112,
+  "test_size": 154,
+  "batch_size": 4,
+  "accumulate_batches": 16,
+  "seed": 159410123,
+  "loss_test": 0.16322261095046997,
+  "accuracy": 0.798701286315918,
+  "f1": 0.8187134265899658,
+  "precision": 0.98591548204422,
+  "recall": 0.699999988079071
+}
