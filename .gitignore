@@ -214,3 +214,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local report, source datasets, and temporary build files
+/relatorio.*
+/relatorio-revisado/
+/sample-base.bib
+/3805712.3809713.pdf
+/tmp/
+/reprodução/data/external/dl19-passages-runs-oficiais/
+/reprodução/data/external/dl20-passages-runs-oficiais/
+/reprodução/data/external/msmarco-*.tsv.gz
+/reprodução/data/external/train-dl*.parquet

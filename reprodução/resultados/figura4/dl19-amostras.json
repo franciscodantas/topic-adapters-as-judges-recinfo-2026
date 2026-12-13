@@ -1,0 +1,4742 @@
+[
+  {
+    "iteration": 0,
+    "rate": 0.03,
+    "pool_runs": [
+      "runid2"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.04,
+    "pool_runs": [
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.05,
+    "pool_runs": [
+      "runid4"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.1,
+    "pool_runs": [
+      "bm25tuned_rm3_p",
+      "TUW19-p1-f",
+      "idst_bert_p3"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.2,
+    "pool_runs": [
+      "TUW19-p2-f",
+      "idst_bert_p1",
+      "bm25base_p",
+      "p_exp_rm3_bert",
+      "UNH_bm25",
+      "TUW19-p1-f",
+      "TUW19-p2-re"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.3,
+    "pool_runs": [
+      "srchvrs_ps_run2",
+      "TUW19-p2-f",
+      "p_bert",
+      "idst_bert_pr2",
+      "UNH_exDL_bm25",
+      "ms_duet_passage",
+      "bm25tuned_p",
+      "idst_bert_p1",
+      "runid5",
+      "TUA1-1",
+      "idst_bert_pr1"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.4,
+    "pool_runs": [
+      "TUW19-p1-re",
+      "p_bert",
+      "idst_bert_pr1",
+      "bm25base_p",
+      "ICT-CKNRM_B50",
+      "test1",
+      "ICT-CKNRM_B",
+      "TUW19-p2-re",
+      "p_exp_bert",
+      "p_exp_rm3_bert",
+      "runid5",
+      "UNH_exDL_bm25",
+      "TUW19-p3-f",
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.5,
+    "pool_runs": [
+      "idst_bert_pr2",
+      "bm25tuned_ax_p",
+      "TUA1-1",
+      "idst_bert_p2",
+      "bm25tuned_prf_p",
+      "bm25tuned_rm3_p",
+      "bm25base_ax_p",
+      "TUW19-p3-re",
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run2",
+      "p_exp_rm3_bert",
+      "TUW19-p2-f",
+      "p_bert",
+      "ICT-BERT2",
+      "idst_bert_p3",
+      "UNH_bm25",
+      "p_exp_bert",
+      "TUW19-p1-f"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.6,
+    "pool_runs": [
+      "bm25tuned_prf_p",
+      "bm25tuned_rm3_p",
+      "bm25base_ax_p",
+      "p_bert",
+      "TUW19-p2-re",
+      "TUW19-p3-re",
+      "TUW19-p1-f",
+      "TUW19-p1-re",
+      "UNH_exDL_bm25",
+      "idst_bert_p1",
+      "runid4",
+      "runid2",
+      "bm25tuned_p",
+      "srchvrs_ps_run1",
+      "TUW19-p2-f",
+      "TUA1-1",
+      "p_exp_rm3_bert",
+      "ICT-CKNRM_B",
+      "bm25base_rm3_p",
+      "idst_bert_p3",
+      "idst_bert_pr1",
+      "bm25base_prf_p"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.7,
+    "pool_runs": [
+      "srchvrs_ps_run1",
+      "bm25tuned_rm3_p",
+      "runid5",
+      "idst_bert_p3",
+      "bm25tuned_ax_p",
+      "UNH_exDL_bm25",
+      "UNH_bm25",
+      "TUW19-p2-f",
+      "bm25base_rm3_p",
+      "TUA1-1",
+      "srchvrs_ps_run3",
+      "runid4",
+      "p_exp_bert",
+      "ms_duet_passage",
+      "test1",
+      "idst_bert_pr2",
+      "TUW19-p3-re",
+      "srchvrs_ps_run2",
+      "p_bert",
+      "bm25tuned_prf_p",
+      "ICT-CKNRM_B",
+      "runid3",
+      "p_exp_rm3_bert",
+      "idst_bert_p2",
+      "bm25base_p"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.8,
+    "pool_runs": [
+      "ms_duet_passage",
+      "TUW19-p3-re",
+      "bm25tuned_prf_p",
+      "bm25base_rm3_p",
+      "bm25base_p",
+      "TUA1-1",
+      "TUW19-p1-f",
+      "TUW19-p1-re",
+      "idst_bert_p1",
+      "test1",
+      "bm25base_ax_p",
+      "bm25tuned_rm3_p",
+      "ICT-BERT2",
+      "p_bert",
+      "p_exp_bert",
+      "TUW19-p2-re",
+      "p_exp_rm3_bert",
+      "ICT-CKNRM_B",
+      "idst_bert_p2",
+      "srchvrs_ps_run2",
+      "UNH_exDL_bm25",
+      "runid5",
+      "runid4",
+      "bm25tuned_p",
+      "bm25base_prf_p",
+      "runid2",
+      "bm25tuned_ax_p",
+      "UNH_bm25",
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 0,
+    "rate": 0.9,
+    "pool_runs": [
+      "bm25tuned_prf_p",
+      "idst_bert_pr1",
+      "bm25base_ax_p",
+      "idst_bert_pr2",
+      "test1",
+      "srchvrs_ps_run3",
+      "idst_bert_p2",
+      "bm25tuned_ax_p",
+      "TUW19-p3-re",
+      "bm25tuned_p",
+      "TUW19-p1-f",
+      "TUW19-p3-f",
+      "runid4",
+      "runid2",
+      "bm25base_p",
+      "ICT-BERT2",
+      "ms_duet_passage",
+      "TUW19-p2-re",
+      "ICT-CKNRM_B50",
+      "runid3",
+      "ICT-CKNRM_B",
+      "p_exp_bert",
+      "bm25base_prf_p",
+      "UNH_bm25",
+      "runid5",
+      "p_exp_rm3_bert",
+      "srchvrs_ps_run2",
+      "TUW19-p2-f",
+      "idst_bert_p1",
+      "TUA1-1",
+      "TUW19-p1-re",
+      "bm25base_rm3_p",
+      "idst_bert_p3"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.03,
+    "pool_runs": [
+      "bm25tuned_rm3_p"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.04,
+    "pool_runs": [
+      "TUW19-p3-re"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.05,
+    "pool_runs": [
+      "bm25base_p"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.1,
+    "pool_runs": [
+      "p_exp_rm3_bert",
+      "idst_bert_pr1",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.2,
+    "pool_runs": [
+      "idst_bert_p2",
+      "TUW19-p1-re",
+      "ICT-CKNRM_B50",
+      "ms_duet_passage",
+      "bm25base_prf_p",
+      "UNH_bm25",
+      "bm25tuned_p"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.3,
+    "pool_runs": [
+      "TUA1-1",
+      "ms_duet_passage",
+      "TUW19-p2-f",
+      "srchvrs_ps_run1",
+      "ICT-CKNRM_B",
+      "TUW19-p1-f",
+      "p_bert",
+      "runid5",
+      "bm25base_rm3_p",
+      "test1",
+      "idst_bert_p2"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.4,
+    "pool_runs": [
+      "bm25base_ax_p",
+      "ICT-BERT2",
+      "runid3",
+      "runid4",
+      "test1",
+      "runid5",
+      "p_bert",
+      "idst_bert_p3",
+      "bm25base_prf_p",
+      "bm25tuned_ax_p",
+      "TUW19-p2-re",
+      "UNH_exDL_bm25",
+      "TUW19-p1-f",
+      "TUW19-p2-f"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.5,
+    "pool_runs": [
+      "idst_bert_p1",
+      "TUW19-p1-f",
+      "bm25base_rm3_p",
+      "srchvrs_ps_run1",
+      "runid4",
+      "idst_bert_pr1",
+      "TUA1-1",
+      "p_exp_bert",
+      "runid3",
+      "TUW19-p2-f",
+      "idst_bert_p2",
+      "TUW19-p2-re",
+      "srchvrs_ps_run3",
+      "TUW19-p3-f",
+      "bm25base_prf_p",
+      "ICT-CKNRM_B50",
+      "runid5",
+      "runid2"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.6,
+    "pool_runs": [
+      "runid4",
+      "srchvrs_ps_run2",
+      "runid5",
+      "TUW19-p1-f",
+      "idst_bert_pr2",
+      "p_exp_rm3_bert",
+      "srchvrs_ps_run1",
+      "ms_duet_passage",
+      "ICT-CKNRM_B50",
+      "TUW19-p3-f",
+      "TUW19-p1-re",
+      "bm25base_prf_p",
+      "bm25tuned_p",
+      "test1",
+      "ICT-BERT2",
+      "TUA1-1",
+      "UNH_exDL_bm25",
+      "bm25tuned_prf_p",
+      "TUW19-p3-re",
+      "idst_bert_p2",
+      "UNH_bm25",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.7,
+    "pool_runs": [
+      "TUW19-p3-re",
+      "UNH_bm25",
+      "runid5",
+      "bm25tuned_rm3_p",
+      "UNH_exDL_bm25",
+      "idst_bert_pr1",
+      "TUW19-p2-f",
+      "bm25base_rm3_p",
+      "p_exp_bert",
+      "TUW19-p1-re",
+      "bm25tuned_ax_p",
+      "TUW19-p2-re",
+      "idst_bert_p2",
+      "bm25base_p",
+      "srchvrs_ps_run2",
+      "bm25base_prf_p",
+      "bm25base_ax_p",
+      "srchvrs_ps_run3",
+      "bm25tuned_prf_p",
+      "ICT-CKNRM_B50",
+      "TUW19-p1-f",
+      "TUW19-p3-f",
+      "idst_bert_pr2",
+      "TUA1-1",
+      "idst_bert_p3"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.8,
+    "pool_runs": [
+      "bm25tuned_ax_p",
+      "bm25tuned_rm3_p",
+      "idst_bert_pr2",
+      "idst_bert_p3",
+      "srchvrs_ps_run2",
+      "idst_bert_pr1",
+      "TUW19-p1-f",
+      "p_bert",
+      "idst_bert_p1",
+      "bm25tuned_p",
+      "TUW19-p2-re",
+      "idst_bert_p2",
+      "TUW19-p3-f",
+      "srchvrs_ps_run3",
+      "TUW19-p2-f",
+      "TUW19-p1-re",
+      "bm25base_ax_p",
+      "p_exp_bert",
+      "ICT-CKNRM_B",
+      "runid3",
+      "ms_duet_passage",
+      "TUW19-p3-re",
+      "ICT-BERT2",
+      "bm25tuned_prf_p",
+      "bm25base_prf_p",
+      "runid2",
+      "p_exp_rm3_bert",
+      "TUA1-1",
+      "test1"
+    ]
+  },
+  {
+    "iteration": 1,
+    "rate": 0.9,
+    "pool_runs": [
+      "p_bert",
+      "runid3",
+      "idst_bert_p1",
+      "p_exp_rm3_bert",
+      "bm25tuned_ax_p",
+      "runid5",
+      "bm25tuned_rm3_p",
+      "TUW19-p2-re",
+      "bm25base_p",
+      "idst_bert_p3",
+      "bm25tuned_prf_p",
+      "idst_bert_p2",
+      "TUW19-p1-re",
+      "idst_bert_pr1",
+      "runid2",
+      "TUA1-1",
+      "bm25base_prf_p",
+      "ICT-CKNRM_B",
+      "TUW19-p3-re",
+      "UNH_exDL_bm25",
+      "srchvrs_ps_run1",
+      "TUW19-p3-f",
+      "test1",
+      "bm25base_rm3_p",
+      "ICT-CKNRM_B50",
+      "runid4",
+      "bm25base_ax_p",
+      "idst_bert_pr2",
+      "bm25tuned_p",
+      "ICT-BERT2",
+      "ms_duet_passage",
+      "TUW19-p1-f",
+      "srchvrs_ps_run2"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.03,
+    "pool_runs": [
+      "test1"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.04,
+    "pool_runs": [
+      "ICT-CKNRM_B50"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.05,
+    "pool_runs": [
+      "bm25tuned_prf_p"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.1,
+    "pool_runs": [
+      "p_exp_bert",
+      "runid2",
+      "bm25tuned_rm3_p"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.2,
+    "pool_runs": [
+      "TUA1-1",
+      "p_exp_rm3_bert",
+      "bm25tuned_prf_p",
+      "idst_bert_p1",
+      "srchvrs_ps_run2",
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.3,
+    "pool_runs": [
+      "bm25tuned_p",
+      "runid3",
+      "bm25base_rm3_p",
+      "TUW19-p1-f",
+      "bm25tuned_ax_p",
+      "ICT-CKNRM_B50",
+      "TUW19-p3-f",
+      "ICT-CKNRM_B",
+      "UNH_exDL_bm25",
+      "srchvrs_ps_run2",
+      "test1"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.4,
+    "pool_runs": [
+      "p_bert",
+      "TUW19-p2-f",
+      "TUW19-p3-re",
+      "p_exp_bert",
+      "bm25tuned_rm3_p",
+      "ICT-CKNRM_B50",
+      "srchvrs_ps_run2",
+      "UNH_bm25",
+      "idst_bert_p2",
+      "bm25base_prf_p",
+      "TUW19-p2-re",
+      "bm25tuned_ax_p",
+      "ICT-CKNRM_B",
+      "runid5"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.5,
+    "pool_runs": [
+      "idst_bert_p1",
+      "bm25tuned_ax_p",
+      "TUW19-p1-f",
+      "srchvrs_ps_run1",
+      "bm25base_prf_p",
+      "TUW19-p3-re",
+      "bm25base_p",
+      "bm25tuned_prf_p",
+      "TUW19-p1-re",
+      "bm25base_rm3_p",
+      "TUW19-p3-f",
+      "TUW19-p2-re",
+      "runid4",
+      "ICT-CKNRM_B",
+      "ICT-BERT2",
+      "TUA1-1",
+      "srchvrs_ps_run3",
+      "ms_duet_passage"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.6,
+    "pool_runs": [
+      "bm25tuned_p",
+      "bm25base_rm3_p",
+      "TUW19-p3-re",
+      "bm25base_ax_p",
+      "srchvrs_ps_run2",
+      "idst_bert_p3",
+      "TUW19-p2-re",
+      "TUW19-p3-f",
+      "ms_duet_passage",
+      "TUA1-1",
+      "p_bert",
+      "ICT-CKNRM_B",
+      "bm25tuned_prf_p",
+      "ICT-BERT2",
+      "UNH_bm25",
+      "idst_bert_pr1",
+      "runid4",
+      "UNH_exDL_bm25",
+      "idst_bert_p1",
+      "TUW19-p1-f",
+      "bm25tuned_rm3_p",
+      "TUW19-p1-re"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.7,
+    "pool_runs": [
+      "TUW19-p1-f",
+      "bm25tuned_p",
+      "srchvrs_ps_run1",
+      "bm25base_p",
+      "bm25base_prf_p",
+      "test1",
+      "idst_bert_p1",
+      "TUW19-p3-re",
+      "p_exp_bert",
+      "TUA1-1",
+      "p_bert",
+      "bm25base_rm3_p",
+      "p_exp_rm3_bert",
+      "srchvrs_ps_run2",
+      "idst_bert_pr1",
+      "ms_duet_passage",
+      "idst_bert_pr2",
+      "ICT-BERT2",
+      "TUW19-p1-re",
+      "idst_bert_p3",
+      "runid4",
+      "idst_bert_p2",
+      "ICT-CKNRM_B",
+      "runid2",
+      "TUW19-p2-f"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.8,
+    "pool_runs": [
+      "TUW19-p2-re",
+      "runid5",
+      "idst_bert_pr2",
+      "test1",
+      "bm25tuned_p",
+      "TUW19-p1-f",
+      "bm25base_p",
+      "idst_bert_p1",
+      "srchvrs_ps_run1",
+      "ICT-CKNRM_B50",
+      "p_exp_rm3_bert",
+      "srchvrs_ps_run3",
+      "idst_bert_p3",
+      "TUW19-p3-re",
+      "ICT-BERT2",
+      "bm25base_rm3_p",
+      "ms_duet_passage",
+      "idst_bert_pr1",
+      "bm25base_prf_p",
+      "idst_bert_p2",
+      "runid4",
+      "ICT-CKNRM_B",
+      "TUW19-p2-f",
+      "UNH_bm25",
+      "TUA1-1",
+      "bm25tuned_rm3_p",
+      "TUW19-p3-f",
+      "runid2",
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 2,
+    "rate": 0.9,
+    "pool_runs": [
+      "bm25tuned_rm3_p",
+      "ICT-BERT2",
+      "idst_bert_p1",
+      "bm25base_prf_p",
+      "p_exp_bert",
+      "bm25tuned_prf_p",
+      "TUW19-p3-re",
+      "p_bert",
+      "TUW19-p1-re",
+      "idst_bert_p3",
+      "test1",
+      "srchvrs_ps_run2",
+      "TUA1-1",
+      "runid2",
+      "ICT-CKNRM_B50",
+      "runid3",
+      "TUW19-p2-re",
+      "TUW19-p1-f",
+      "bm25base_p",
+      "bm25base_ax_p",
+      "idst_bert_p2",
+      "bm25base_rm3_p",
+      "bm25tuned_ax_p",
+      "bm25tuned_p",
+      "runid4",
+      "idst_bert_pr2",
+      "runid5",
+      "p_exp_rm3_bert",
+      "srchvrs_ps_run1",
+      "UNH_bm25",
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run3",
+      "ms_duet_passage"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.03,
+    "pool_runs": [
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.04,
+    "pool_runs": [
+      "bm25base_rm3_p"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.05,
+    "pool_runs": [
+      "test1"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.1,
+    "pool_runs": [
+      "runid2",
+      "bm25base_prf_p",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.2,
+    "pool_runs": [
+      "TUW19-p2-re",
+      "ms_duet_passage",
+      "ICT-BERT2",
+      "ICT-CKNRM_B",
+      "idst_bert_pr1",
+      "srchvrs_ps_run3",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.3,
+    "pool_runs": [
+      "p_bert",
+      "idst_bert_p2",
+      "TUW19-p3-re",
+      "idst_bert_p3",
+      "ICT-CKNRM_B50",
+      "TUA1-1",
+      "UNH_exDL_bm25",
+      "runid5",
+      "TUW19-p1-f",
+      "idst_bert_pr1",
+      "bm25base_rm3_p"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.4,
+    "pool_runs": [
+      "p_exp_bert",
+      "TUW19-p2-f",
+      "runid5",
+      "TUW19-p2-re",
+      "bm25tuned_p",
+      "srchvrs_ps_run2",
+      "ICT-CKNRM_B",
+      "TUW19-p3-f",
+      "idst_bert_pr2",
+      "p_bert",
+      "TUW19-p1-f",
+      "p_exp_rm3_bert",
+      "bm25tuned_ax_p",
+      "bm25tuned_prf_p"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.5,
+    "pool_runs": [
+      "test1",
+      "p_exp_bert",
+      "TUW19-p2-f",
+      "bm25tuned_p",
+      "p_exp_rm3_bert",
+      "UNH_exDL_bm25",
+      "ICT-BERT2",
+      "ICT-CKNRM_B50",
+      "runid4",
+      "TUW19-p3-f",
+      "bm25tuned_prf_p",
+      "TUW19-p2-re",
+      "bm25base_prf_p",
+      "runid5",
+      "p_bert",
+      "idst_bert_p3",
+      "bm25base_p",
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.6,
+    "pool_runs": [
+      "idst_bert_pr1",
+      "runid2",
+      "srchvrs_ps_run2",
+      "ICT-CKNRM_B",
+      "runid3",
+      "idst_bert_p3",
+      "TUW19-p1-re",
+      "bm25tuned_p",
+      "bm25base_rm3_p",
+      "TUW19-p1-f",
+      "bm25base_ax_p",
+      "TUW19-p3-f",
+      "test1",
+      "bm25tuned_ax_p",
+      "bm25tuned_rm3_p",
+      "ICT-CKNRM_B50",
+      "p_bert",
+      "TUW19-p2-f",
+      "runid5",
+      "idst_bert_p1",
+      "ms_duet_passage",
+      "bm25base_prf_p"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.7,
+    "pool_runs": [
+      "bm25base_rm3_p",
+      "idst_bert_p3",
+      "runid2",
+      "bm25tuned_rm3_p",
+      "TUW19-p3-re",
+      "TUW19-p2-re",
+      "idst_bert_p2",
+      "idst_bert_pr1",
+      "runid3",
+      "TUW19-p2-f",
+      "TUW19-p1-f",
+      "p_bert",
+      "bm25tuned_prf_p",
+      "bm25tuned_p",
+      "ICT-BERT2",
+      "bm25base_prf_p",
+      "bm25tuned_ax_p",
+      "bm25base_p",
+      "UNH_exDL_bm25",
+      "UNH_bm25",
+      "p_exp_bert",
+      "srchvrs_ps_run2",
+      "bm25base_ax_p",
+      "srchvrs_ps_run1",
+      "ICT-CKNRM_B"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.8,
+    "pool_runs": [
+      "runid2",
+      "bm25tuned_prf_p",
+      "runid3",
+      "idst_bert_p3",
+      "ms_duet_passage",
+      "TUW19-p3-re",
+      "bm25tuned_p",
+      "ICT-BERT2",
+      "TUW19-p2-f",
+      "idst_bert_p1",
+      "test1",
+      "TUW19-p1-re",
+      "TUA1-1",
+      "p_exp_bert",
+      "UNH_bm25",
+      "idst_bert_pr2",
+      "TUW19-p1-f",
+      "bm25base_ax_p",
+      "TUW19-p3-f",
+      "idst_bert_p2",
+      "srchvrs_ps_run3",
+      "p_bert",
+      "bm25base_prf_p",
+      "bm25base_rm3_p",
+      "bm25base_p",
+      "runid4",
+      "ICT-CKNRM_B",
+      "idst_bert_pr1",
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 3,
+    "rate": 0.9,
+    "pool_runs": [
+      "TUA1-1",
+      "runid4",
+      "TUW19-p1-f",
+      "TUW19-p1-re",
+      "p_bert",
+      "bm25tuned_p",
+      "srchvrs_ps_run3",
+      "runid3",
+      "ICT-BERT2",
+      "TUW19-p2-f",
+      "p_exp_rm3_bert",
+      "idst_bert_p1",
+      "TUW19-p3-re",
+      "TUW19-p2-re",
+      "idst_bert_pr2",
+      "bm25base_prf_p",
+      "bm25tuned_prf_p",
+      "TUW19-p3-f",
+      "bm25base_p",
+      "bm25tuned_rm3_p",
+      "ICT-CKNRM_B50",
+      "bm25base_rm3_p",
+      "idst_bert_p2",
+      "idst_bert_p3",
+      "srchvrs_ps_run1",
+      "test1",
+      "idst_bert_pr1",
+      "bm25base_ax_p",
+      "srchvrs_ps_run2",
+      "bm25tuned_ax_p",
+      "UNH_bm25",
+      "p_exp_bert",
+      "ICT-CKNRM_B"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.03,
+    "pool_runs": [
+      "p_exp_bert"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.04,
+    "pool_runs": [
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.05,
+    "pool_runs": [
+      "idst_bert_p1"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.1,
+    "pool_runs": [
+      "bm25base_p",
+      "p_exp_bert",
+      "idst_bert_p3"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.2,
+    "pool_runs": [
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run1",
+      "TUW19-p2-re",
+      "p_exp_bert",
+      "ms_duet_passage",
+      "p_exp_rm3_bert",
+      "ICT-CKNRM_B"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.3,
+    "pool_runs": [
+      "bm25tuned_ax_p",
+      "bm25tuned_prf_p",
+      "idst_bert_pr1",
+      "TUW19-p3-re",
+      "TUW19-p1-f",
+      "srchvrs_ps_run1",
+      "bm25base_rm3_p",
+      "TUW19-p2-f",
+      "idst_bert_p2",
+      "TUW19-p1-re",
+      "ICT-CKNRM_B50"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.4,
+    "pool_runs": [
+      "srchvrs_ps_run2",
+      "TUW19-p3-f",
+      "p_bert",
+      "p_exp_rm3_bert",
+      "runid3",
+      "TUW19-p1-f",
+      "bm25base_rm3_p",
+      "UNH_exDL_bm25",
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run1",
+      "runid2",
+      "bm25base_p",
+      "runid4",
+      "ICT-CKNRM_B50"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.5,
+    "pool_runs": [
+      "idst_bert_pr1",
+      "bm25base_prf_p",
+      "TUW19-p1-re",
+      "test1",
+      "UNH_exDL_bm25",
+      "runid3",
+      "bm25base_p",
+      "idst_bert_p2",
+      "bm25tuned_prf_p",
+      "idst_bert_pr2",
+      "srchvrs_ps_run2",
+      "TUW19-p2-re",
+      "TUW19-p1-f",
+      "bm25base_ax_p",
+      "ICT-CKNRM_B",
+      "runid5",
+      "ms_duet_passage",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.6,
+    "pool_runs": [
+      "ICT-CKNRM_B50",
+      "bm25base_p",
+      "UNH_exDL_bm25",
+      "bm25tuned_prf_p",
+      "runid4",
+      "TUW19-p2-f",
+      "bm25tuned_rm3_p",
+      "idst_bert_p3",
+      "idst_bert_p1",
+      "p_exp_bert",
+      "bm25base_rm3_p",
+      "runid3",
+      "p_exp_rm3_bert",
+      "runid2",
+      "runid5",
+      "bm25base_prf_p",
+      "TUW19-p1-re",
+      "ms_duet_passage",
+      "TUW19-p3-f",
+      "bm25tuned_p",
+      "idst_bert_p2",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.7,
+    "pool_runs": [
+      "ICT-CKNRM_B50",
+      "TUW19-p3-f",
+      "idst_bert_p3",
+      "runid3",
+      "bm25tuned_ax_p",
+      "runid4",
+      "ms_duet_passage",
+      "runid2",
+      "srchvrs_ps_run1",
+      "TUW19-p2-re",
+      "p_exp_bert",
+      "test1",
+      "TUW19-p2-f",
+      "TUW19-p3-re",
+      "bm25tuned_prf_p",
+      "srchvrs_ps_run2",
+      "idst_bert_pr2",
+      "bm25base_p",
+      "runid5",
+      "TUW19-p1-re",
+      "TUW19-p1-f",
+      "UNH_bm25",
+      "ICT-CKNRM_B",
+      "bm25base_ax_p",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.8,
+    "pool_runs": [
+      "idst_bert_pr2",
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run3",
+      "UNH_exDL_bm25",
+      "ICT-CKNRM_B50",
+      "TUW19-p1-f",
+      "bm25tuned_p",
+      "p_exp_rm3_bert",
+      "TUW19-p3-f",
+      "ICT-BERT2",
+      "p_exp_bert",
+      "srchvrs_ps_run2",
+      "bm25base_p",
+      "idst_bert_p2",
+      "bm25base_prf_p",
+      "TUA1-1",
+      "idst_bert_p1",
+      "runid3",
+      "bm25tuned_prf_p",
+      "runid5",
+      "bm25base_ax_p",
+      "runid2",
+      "p_bert",
+      "idst_bert_p3",
+      "bm25tuned_ax_p",
+      "runid4",
+      "TUW19-p1-re",
+      "TUW19-p2-f",
+      "TUW19-p3-re"
+    ]
+  },
+  {
+    "iteration": 4,
+    "rate": 0.9,
+    "pool_runs": [
+      "TUW19-p2-re",
+      "idst_bert_p2",
+      "runid3",
+      "TUW19-p3-re",
+      "bm25tuned_prf_p",
+      "TUW19-p1-f",
+      "bm25tuned_ax_p",
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run3",
+      "idst_bert_pr2",
+      "UNH_exDL_bm25",
+      "TUA1-1",
+      "UNH_bm25",
+      "p_exp_bert",
+      "ICT-BERT2",
+      "srchvrs_ps_run1",
+      "TUW19-p2-f",
+      "test1",
+      "runid4",
+      "bm25base_p",
+      "srchvrs_ps_run2",
+      "p_exp_rm3_bert",
+      "runid2",
+      "bm25base_rm3_p",
+      "runid5",
+      "bm25base_prf_p",
+      "bm25tuned_p",
+      "ICT-CKNRM_B50",
+      "idst_bert_p3",
+      "idst_bert_p1",
+      "bm25base_ax_p",
+      "bm25tuned_rm3_p",
+      "TUW19-p3-f"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.03,
+    "pool_runs": [
+      "test1"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.04,
+    "pool_runs": [
+      "bm25tuned_p"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.05,
+    "pool_runs": [
+      "idst_bert_p1"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.1,
+    "pool_runs": [
+      "ICT-BERT2",
+      "runid4",
+      "TUW19-p1-re"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.2,
+    "pool_runs": [
+      "idst_bert_pr2",
+      "idst_bert_p1",
+      "p_bert",
+      "ms_duet_passage",
+      "runid3",
+      "srchvrs_ps_run1",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.3,
+    "pool_runs": [
+      "idst_bert_p2",
+      "UNH_bm25",
+      "bm25tuned_prf_p",
+      "TUW19-p1-re",
+      "p_exp_rm3_bert",
+      "idst_bert_pr1",
+      "bm25base_p",
+      "ICT-BERT2",
+      "TUW19-p2-f",
+      "TUW19-p2-re",
+      "ICT-CKNRM_B"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.4,
+    "pool_runs": [
+      "p_bert",
+      "UNH_bm25",
+      "TUW19-p2-re",
+      "bm25tuned_rm3_p",
+      "idst_bert_pr2",
+      "TUW19-p1-re",
+      "UNH_exDL_bm25",
+      "ms_duet_passage",
+      "p_exp_rm3_bert",
+      "runid3",
+      "idst_bert_p1",
+      "bm25base_p",
+      "bm25base_rm3_p",
+      "ICT-BERT2"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.5,
+    "pool_runs": [
+      "runid4",
+      "bm25tuned_rm3_p",
+      "idst_bert_pr2",
+      "ms_duet_passage",
+      "bm25base_rm3_p",
+      "srchvrs_ps_run3",
+      "idst_bert_p2",
+      "TUA1-1",
+      "bm25tuned_ax_p",
+      "TUW19-p3-f",
+      "TUW19-p1-f",
+      "UNH_exDL_bm25",
+      "ICT-CKNRM_B",
+      "bm25tuned_p",
+      "runid3",
+      "idst_bert_p1",
+      "srchvrs_ps_run1",
+      "bm25base_prf_p"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.6,
+    "pool_runs": [
+      "bm25base_ax_p",
+      "bm25base_p",
+      "TUW19-p2-re",
+      "TUW19-p1-re",
+      "TUW19-p1-f",
+      "ICT-CKNRM_B50",
+      "p_exp_bert",
+      "srchvrs_ps_run3",
+      "runid2",
+      "bm25tuned_prf_p",
+      "srchvrs_ps_run2",
+      "ms_duet_passage",
+      "bm25base_prf_p",
+      "TUW19-p3-re",
+      "idst_bert_p3",
+      "ICT-CKNRM_B",
+      "bm25tuned_ax_p",
+      "UNH_exDL_bm25",
+      "runid3",
+      "runid4",
+      "bm25base_rm3_p",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.7,
+    "pool_runs": [
+      "srchvrs_ps_run3",
+      "runid2",
+      "idst_bert_p3",
+      "bm25base_ax_p",
+      "idst_bert_p2",
+      "runid5",
+      "p_exp_bert",
+      "bm25tuned_ax_p",
+      "p_bert",
+      "TUW19-p2-re",
+      "ICT-BERT2",
+      "srchvrs_ps_run1",
+      "idst_bert_pr1",
+      "bm25tuned_p",
+      "bm25tuned_rm3_p",
+      "runid3",
+      "TUA1-1",
+      "idst_bert_p1",
+      "srchvrs_ps_run2",
+      "TUW19-p2-f",
+      "TUW19-p3-f",
+      "UNH_bm25",
+      "ICT-CKNRM_B50",
+      "idst_bert_pr2",
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.8,
+    "pool_runs": [
+      "srchvrs_ps_run1",
+      "TUW19-p2-f",
+      "bm25tuned_p",
+      "TUW19-p1-re",
+      "TUW19-p3-f",
+      "test1",
+      "bm25base_ax_p",
+      "srchvrs_ps_run3",
+      "bm25tuned_ax_p",
+      "ICT-CKNRM_B50",
+      "TUW19-p1-f",
+      "bm25base_p",
+      "TUW19-p3-re",
+      "idst_bert_pr1",
+      "bm25tuned_rm3_p",
+      "UNH_exDL_bm25",
+      "idst_bert_p1",
+      "p_bert",
+      "UNH_bm25",
+      "srchvrs_ps_run2",
+      "ICT-BERT2",
+      "runid3",
+      "ms_duet_passage",
+      "bm25tuned_prf_p",
+      "runid2",
+      "idst_bert_p2",
+      "ICT-CKNRM_B",
+      "idst_bert_pr2",
+      "TUW19-p2-re"
+    ]
+  },
+  {
+    "iteration": 5,
+    "rate": 0.9,
+    "pool_runs": [
+      "ICT-CKNRM_B50",
+      "TUW19-p2-f",
+      "TUW19-p3-re",
+      "UNH_exDL_bm25",
+      "bm25base_rm3_p",
+      "bm25tuned_ax_p",
+      "ICT-BERT2",
+      "idst_bert_p1",
+      "idst_bert_pr2",
+      "UNH_bm25",
+      "runid2",
+      "idst_bert_pr1",
+      "bm25tuned_prf_p",
+      "bm25base_prf_p",
+      "idst_bert_p3",
+      "TUW19-p2-re",
+      "p_exp_bert",
+      "ms_duet_passage",
+      "runid4",
+      "p_bert",
+      "bm25tuned_rm3_p",
+      "p_exp_rm3_bert",
+      "TUW19-p3-f",
+      "ICT-CKNRM_B",
+      "idst_bert_p2",
+      "srchvrs_ps_run2",
+      "TUW19-p1-re",
+      "srchvrs_ps_run1",
+      "srchvrs_ps_run3",
+      "bm25base_ax_p",
+      "TUA1-1",
+      "bm25base_p",
+      "test1"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.03,
+    "pool_runs": [
+      "bm25tuned_prf_p"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.04,
+    "pool_runs": [
+      "ICT-BERT2"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.05,
+    "pool_runs": [
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.1,
+    "pool_runs": [
+      "runid5",
+      "bm25base_prf_p",
+      "TUW19-p3-re"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.2,
+    "pool_runs": [
+      "test1",
+      "idst_bert_pr2",
+      "bm25tuned_prf_p",
+      "bm25base_rm3_p",
+      "p_exp_bert",
+      "p_exp_rm3_bert",
+      "runid5"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.3,
+    "pool_runs": [
+      "idst_bert_p2",
+      "runid3",
+      "runid2",
+      "p_exp_rm3_bert",
+      "ms_duet_passage",
+      "TUW19-p1-re",
+      "idst_bert_pr2",
+      "ICT-CKNRM_B",
+      "bm25base_p",
+      "idst_bert_pr1",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.4,
+    "pool_runs": [
+      "runid4",
+      "bm25tuned_p",
+      "TUW19-p3-f",
+      "idst_bert_p3",
+      "TUW19-p1-f",
+      "srchvrs_ps_run1",
+      "TUW19-p2-f",
+      "p_exp_rm3_bert",
+      "UNH_bm25",
+      "test1",
+      "TUW19-p3-re",
+      "ms_duet_passage",
+      "idst_bert_p1",
+      "bm25base_ax_p"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.5,
+    "pool_runs": [
+      "bm25base_prf_p",
+      "idst_bert_p2",
+      "bm25tuned_rm3_p",
+      "p_exp_rm3_bert",
+      "runid3",
+      "bm25base_p",
+      "TUW19-p1-f",
+      "bm25base_rm3_p",
+      "p_exp_bert",
+      "idst_bert_pr1",
+      "srchvrs_ps_run3",
+      "bm25tuned_p",
+      "UNH_bm25",
+      "bm25tuned_ax_p",
+      "runid2",
+      "idst_bert_pr2",
+      "bm25tuned_prf_p",
+      "ICT-BERT2"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.6,
+    "pool_runs": [
+      "bm25base_rm3_p",
+      "runid5",
+      "p_exp_rm3_bert",
+      "ms_duet_passage",
+      "bm25base_p",
+      "srchvrs_ps_run1",
+      "TUW19-p3-f",
+      "TUW19-p1-re",
+      "TUW19-p2-f",
+      "TUW19-p2-re",
+      "bm25tuned_ax_p",
+      "idst_bert_p1",
+      "bm25base_ax_p",
+      "runid3",
+      "runid4",
+      "ICT-BERT2",
+      "runid2",
+      "idst_bert_p3",
+      "ICT-CKNRM_B50",
+      "idst_bert_p2",
+      "srchvrs_ps_run3",
+      "bm25tuned_p"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.7,
+    "pool_runs": [
+      "idst_bert_p1",
+      "p_bert",
+      "idst_bert_pr1",
+      "srchvrs_ps_run1",
+      "srchvrs_ps_run3",
+      "bm25base_prf_p",
+      "test1",
+      "p_exp_rm3_bert",
+      "bm25base_p",
+      "bm25tuned_prf_p",
+      "TUW19-p3-re",
+      "runid4",
+      "TUA1-1",
+      "idst_bert_pr2",
+      "UNH_bm25",
+      "ms_duet_passage",
+      "runid5",
+      "ICT-CKNRM_B",
+      "ICT-BERT2",
+      "idst_bert_p2",
+      "UNH_exDL_bm25",
+      "runid3",
+      "bm25tuned_rm3_p",
+      "TUW19-p2-f",
+      "TUW19-p2-re"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.8,
+    "pool_runs": [
+      "ICT-CKNRM_B",
+      "TUW19-p2-re",
+      "test1",
+      "TUW19-p1-f",
+      "idst_bert_p3",
+      "bm25base_p",
+      "bm25base_rm3_p",
+      "ICT-BERT2",
+      "p_exp_bert",
+      "TUA1-1",
+      "srchvrs_ps_run1",
+      "idst_bert_p1",
+      "bm25tuned_ax_p",
+      "bm25tuned_prf_p",
+      "ms_duet_passage",
+      "idst_bert_pr1",
+      "p_exp_rm3_bert",
+      "TUW19-p1-re",
+      "runid3",
+      "srchvrs_ps_run3",
+      "runid2",
+      "p_bert",
+      "bm25tuned_p",
+      "bm25base_prf_p",
+      "bm25tuned_rm3_p",
+      "runid5",
+      "UNH_bm25",
+      "ICT-CKNRM_B50",
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 6,
+    "rate": 0.9,
+    "pool_runs": [
+      "p_exp_rm3_bert",
+      "UNH_bm25",
+      "bm25base_rm3_p",
+      "idst_bert_p3",
+      "bm25tuned_prf_p",
+      "idst_bert_pr1",
+      "TUW19-p1-f",
+      "ICT-CKNRM_B",
+      "TUW19-p1-re",
+      "runid3",
+      "bm25base_p",
+      "idst_bert_p2",
+      "bm25tuned_p",
+      "srchvrs_ps_run1",
+      "idst_bert_p1",
+      "srchvrs_ps_run2",
+      "TUW19-p3-f",
+      "ICT-BERT2",
+      "TUW19-p2-re",
+      "p_exp_bert",
+      "bm25tuned_rm3_p",
+      "TUW19-p3-re",
+      "runid5",
+      "UNH_exDL_bm25",
+      "bm25tuned_ax_p",
+      "ms_duet_passage",
+      "idst_bert_pr2",
+      "ICT-CKNRM_B50",
+      "runid4",
+      "bm25base_ax_p",
+      "TUA1-1",
+      "runid2",
+      "bm25base_prf_p"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.03,
+    "pool_runs": [
+      "runid2"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.04,
+    "pool_runs": [
+      "runid2"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.05,
+    "pool_runs": [
+      "TUW19-p1-re"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.1,
+    "pool_runs": [
+      "idst_bert_p2",
+      "bm25tuned_rm3_p",
+      "idst_bert_pr2"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.2,
+    "pool_runs": [
+      "ICT-CKNRM_B50",
+      "TUW19-p3-f",
+      "srchvrs_ps_run3",
+      "p_bert",
+      "idst_bert_p1",
+      "bm25tuned_ax_p",
+      "bm25base_prf_p"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.3,
+    "pool_runs": [
+      "runid5",
+      "TUW19-p1-re",
+      "idst_bert_p3",
+      "idst_bert_pr1",
+      "TUW19-p2-f",
+      "test1",
+      "idst_bert_p2",
+      "bm25tuned_rm3_p",
+      "p_exp_rm3_bert",
+      "bm25base_prf_p",
+      "idst_bert_p1"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.4,
+    "pool_runs": [
+      "test1",
+      "bm25tuned_p",
+      "TUW19-p1-re",
+      "idst_bert_p2",
+      "p_exp_rm3_bert",
+      "TUW19-p3-f",
+      "ICT-CKNRM_B",
+      "bm25base_p",
+      "TUW19-p2-re",
+      "ICT-BERT2",
+      "srchvrs_ps_run3",
+      "ICT-CKNRM_B50",
+      "runid4",
+      "UNH_bm25"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.5,
+    "pool_runs": [
+      "UNH_exDL_bm25",
+      "UNH_bm25",
+      "ICT-CKNRM_B",
+      "bm25tuned_ax_p",
+      "bm25tuned_p",
+      "TUW19-p3-f",
+      "runid3",
+      "srchvrs_ps_run3",
+      "ICT-BERT2",
+      "bm25base_ax_p",
+      "TUW19-p1-re",
+      "srchvrs_ps_run1",
+      "srchvrs_ps_run2",
+      "bm25tuned_prf_p",
+      "idst_bert_pr1",
+      "bm25base_p",
+      "bm25base_rm3_p",
+      "p_exp_bert"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.6,
+    "pool_runs": [
+      "ICT-CKNRM_B50",
+      "srchvrs_ps_run3",
+      "bm25base_p",
+      "ms_duet_passage",
+      "srchvrs_ps_run2",
+      "bm25base_prf_p",
+      "idst_bert_pr1",
+      "UNH_exDL_bm25",
+      "runid5",
+      "runid2",
+      "bm25tuned_rm3_p",
+      "bm25tuned_ax_p",
+      "TUW19-p3-f",
+      "idst_bert_pr2",
+      "p_exp_rm3_bert",
+      "TUW19-p2-f",
+      "p_bert",
+      "bm25tuned_p",
+      "UNH_bm25",
+      "runid4",
+      "TUW19-p1-re",
+      "TUA1-1"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.7,
+    "pool_runs": [
+      "runid5",
+      "TUA1-1",
+      "TUW19-p1-re",
+      "UNH_bm25",
+      "TUW19-p1-f",
+      "bm25tuned_ax_p",
+      "idst_bert_p2",
+      "test1",
+      "runid2",
+      "TUW19-p3-re",
+      "srchvrs_ps_run1",
+      "UNH_exDL_bm25",
+      "TUW19-p2-re",
+      "idst_bert_p1",
+      "idst_bert_pr2",
+      "bm25base_ax_p",
+      "srchvrs_ps_run2",
+      "p_bert",
+      "bm25base_rm3_p",
+      "bm25tuned_rm3_p",
+      "idst_bert_p3",
+      "TUW19-p2-f",
+      "ICT-CKNRM_B50",
+      "idst_bert_pr1",
+      "p_exp_bert"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.8,
+    "pool_runs": [
+      "TUW19-p3-re",
+      "bm25base_prf_p",
+      "bm25base_p",
+      "UNH_bm25",
+      "ICT-BERT2",
+      "idst_bert_pr2",
+      "TUW19-p1-f",
+      "srchvrs_ps_run2",
+      "ICT-CKNRM_B",
+      "bm25tuned_prf_p",
+      "bm25tuned_ax_p",
+      "bm25base_ax_p",
+      "TUW19-p2-f",
+      "runid3",
+      "runid2",
+      "TUA1-1",
+      "runid4",
+      "srchvrs_ps_run1",
+      "p_bert",
+      "ms_duet_passage",
+      "idst_bert_pr1",
+      "TUW19-p1-re",
+      "bm25tuned_rm3_p",
+      "TUW19-p2-re",
+      "srchvrs_ps_run3",
+      "runid5",
+      "bm25base_rm3_p",
+      "TUW19-p3-f",
+      "idst_bert_p3"
+    ]
+  },
+  {
+    "iteration": 7,
+    "rate": 0.9,
+    "pool_runs": [
+      "TUW19-p2-f",
+      "TUW19-p3-f",
+      "runid3",
+      "bm25tuned_prf_p",
+      "srchvrs_ps_run2",
+      "p_exp_rm3_bert",
+      "runid4",
+      "srchvrs_ps_run1",
+      "idst_bert_p2",
+      "TUW19-p1-re",
+      "idst_bert_pr1",
+      "TUW19-p3-re",
+      "test1",
+      "TUA1-1",
+      "bm25tuned_rm3_p",
+      "bm25base_p",
+      "idst_bert_p1",
+      "TUW19-p2-re",
+      "ICT-CKNRM_B",
+      "ms_duet_passage",
+      "bm25base_prf_p",
+      "idst_bert_p3",
+      "bm25tuned_ax_p",
+      "idst_bert_pr2",
+      "TUW19-p1-f",
+      "ICT-CKNRM_B50",
+      "srchvrs_ps_run3",
+      "bm25base_ax_p",
+      "UNH_exDL_bm25",
+      "runid5",
+      "bm25tuned_p",
+      "p_exp_bert",
+      "bm25base_rm3_p"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.03,
+    "pool_runs": [
+      "ICT-CKNRM_B"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.04,
+    "pool_runs": [
+      "ICT-CKNRM_B"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.05,
+    "pool_runs": [
+      "bm25base_ax_p"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.1,
+    "pool_runs": [
+      "p_exp_bert",
+      "idst_bert_pr2",
+      "bm25base_p"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.2,
+    "pool_runs": [
+      "bm25tuned_rm3_p",
+      "TUW19-p3-re",
+      "p_exp_rm3_bert",
+      "idst_bert_pr1",
+      "runid2",
+      "runid3",
+      "bm25base_p"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.3,
+    "pool_runs": [
+      "idst_bert_p1",
+      "srchvrs_ps_run2",
+      "TUA1-1",
+      "runid3",
+      "bm25tuned_rm3_p",
+      "srchvrs_ps_run3",
+      "test1",
+      "bm25base_ax_p",
+      "idst_bert_pr2",
+      "p_exp_rm3_bert",
+      "runid5"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.4,
+    "pool_runs": [
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run3",
+      "UNH_exDL_bm25",
+      "test1",
+      "TUA1-1",
+      "idst_bert_p1",
+      "TUW19-p3-f",
+      "runid2",
+      "TUW19-p3-re",
+      "ms_duet_passage",
+      "bm25tuned_p",
+      "bm25tuned_rm3_p",
+      "TUW19-p2-f",
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.5,
+    "pool_runs": [
+      "TUW19-p3-re",
+      "bm25base_ax_p",
+      "idst_bert_p3",
+      "runid4",
+      "ms_duet_passage",
+      "ICT-CKNRM_B50",
+      "TUW19-p3-f",
+      "p_exp_rm3_bert",
+      "UNH_bm25",
+      "UNH_exDL_bm25",
+      "runid2",
+      "runid3",
+      "idst_bert_p1",
+      "srchvrs_ps_run2",
+      "runid5",
+      "srchvrs_ps_run3",
+      "idst_bert_pr2",
+      "bm25tuned_p"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.6,
+    "pool_runs": [
+      "TUW19-p2-f",
+      "srchvrs_ps_run3",
+      "TUW19-p3-f",
+      "bm25base_prf_p",
+      "ICT-BERT2",
+      "bm25tuned_prf_p",
+      "p_exp_rm3_bert",
+      "TUW19-p1-re",
+      "ms_duet_passage",
+      "idst_bert_pr2",
+      "idst_bert_p1",
+      "bm25tuned_ax_p",
+      "bm25base_p",
+      "srchvrs_ps_run2",
+      "TUW19-p2-re",
+      "bm25base_ax_p",
+      "bm25tuned_p",
+      "p_exp_bert",
+      "bm25tuned_rm3_p",
+      "runid5",
+      "idst_bert_p2",
+      "ICT-CKNRM_B50"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.7,
+    "pool_runs": [
+      "idst_bert_pr1",
+      "bm25base_ax_p",
+      "TUW19-p3-f",
+      "UNH_exDL_bm25",
+      "bm25base_prf_p",
+      "p_exp_rm3_bert",
+      "bm25base_rm3_p",
+      "ms_duet_passage",
+      "test1",
+      "p_bert",
+      "ICT-CKNRM_B",
+      "runid3",
+      "UNH_bm25",
+      "TUW19-p2-f",
+      "idst_bert_pr2",
+      "TUA1-1",
+      "srchvrs_ps_run1",
+      "TUW19-p2-re",
+      "p_exp_bert",
+      "runid5",
+      "runid4",
+      "bm25tuned_p",
+      "TUW19-p3-re",
+      "idst_bert_p1",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.8,
+    "pool_runs": [
+      "test1",
+      "idst_bert_p1",
+      "TUW19-p1-f",
+      "ICT-CKNRM_B",
+      "UNH_exDL_bm25",
+      "idst_bert_pr2",
+      "TUW19-p3-f",
+      "TUW19-p3-re",
+      "srchvrs_ps_run1",
+      "p_exp_rm3_bert",
+      "idst_bert_p3",
+      "bm25base_rm3_p",
+      "p_exp_bert",
+      "UNH_bm25",
+      "idst_bert_p2",
+      "TUA1-1",
+      "bm25base_prf_p",
+      "TUW19-p2-f",
+      "runid3",
+      "p_bert",
+      "bm25tuned_rm3_p",
+      "ICT-CKNRM_B50",
+      "bm25tuned_ax_p",
+      "bm25base_p",
+      "TUW19-p1-re",
+      "ms_duet_passage",
+      "srchvrs_ps_run2",
+      "runid4",
+      "bm25base_ax_p"
+    ]
+  },
+  {
+    "iteration": 8,
+    "rate": 0.9,
+    "pool_runs": [
+      "srchvrs_ps_run2",
+      "runid2",
+      "ICT-BERT2",
+      "bm25tuned_p",
+      "idst_bert_p2",
+      "idst_bert_pr2",
+      "bm25base_ax_p",
+      "bm25tuned_prf_p",
+      "idst_bert_p1",
+      "runid5",
+      "bm25base_rm3_p",
+      "p_exp_rm3_bert",
+      "TUW19-p3-f",
+      "runid3",
+      "TUA1-1",
+      "bm25tuned_rm3_p",
+      "idst_bert_p3",
+      "srchvrs_ps_run1",
+      "p_bert",
+      "runid4",
+      "TUW19-p1-f",
+      "TUW19-p3-re",
+      "TUW19-p2-f",
+      "idst_bert_pr1",
+      "bm25tuned_ax_p",
+      "ICT-CKNRM_B50",
+      "test1",
+      "ms_duet_passage",
+      "TUW19-p1-re",
+      "UNH_exDL_bm25",
+      "bm25base_prf_p",
+      "UNH_bm25",
+      "bm25base_p"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.03,
+    "pool_runs": [
+      "p_exp_bert"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.04,
+    "pool_runs": [
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.05,
+    "pool_runs": [
+      "runid4"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.1,
+    "pool_runs": [
+      "runid2",
+      "srchvrs_ps_run1",
+      "srchvrs_ps_run3"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.2,
+    "pool_runs": [
+      "runid3",
+      "TUW19-p2-re",
+      "idst_bert_pr2",
+      "UNH_exDL_bm25",
+      "ms_duet_passage",
+      "srchvrs_ps_run2",
+      "TUA1-1"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.3,
+    "pool_runs": [
+      "UNH_bm25",
+      "idst_bert_p1",
+      "ICT-BERT2",
+      "TUW19-p1-re",
+      "idst_bert_p3",
+      "TUW19-p2-f",
+      "p_bert",
+      "UNH_exDL_bm25",
+      "ms_duet_passage",
+      "runid2",
+      "bm25tuned_prf_p"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.4,
+    "pool_runs": [
+      "TUW19-p3-f",
+      "p_bert",
+      "bm25base_ax_p",
+      "TUW19-p2-f",
+      "bm25tuned_prf_p",
+      "bm25base_prf_p",
+      "test1",
+      "TUA1-1",
+      "TUW19-p2-re",
+      "TUW19-p3-re",
+      "ICT-CKNRM_B",
+      "bm25tuned_p",
+      "runid2",
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.5,
+    "pool_runs": [
+      "bm25tuned_rm3_p",
+      "runid3",
+      "idst_bert_p3",
+      "UNH_bm25",
+      "runid2",
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run3",
+      "runid4",
+      "TUW19-p1-re",
+      "p_bert",
+      "srchvrs_ps_run1",
+      "bm25base_rm3_p",
+      "bm25tuned_prf_p",
+      "ICT-CKNRM_B50",
+      "bm25base_ax_p",
+      "p_exp_rm3_bert",
+      "runid5",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.6,
+    "pool_runs": [
+      "TUA1-1",
+      "idst_bert_p1",
+      "TUW19-p1-f",
+      "ICT-CKNRM_B50",
+      "bm25base_p",
+      "runid5",
+      "idst_bert_pr1",
+      "p_bert",
+      "idst_bert_pr2",
+      "p_exp_bert",
+      "bm25tuned_p",
+      "TUW19-p2-re",
+      "idst_bert_p3",
+      "bm25base_rm3_p",
+      "TUW19-p1-re",
+      "ICT-BERT2",
+      "bm25tuned_ax_p",
+      "TUW19-p2-f",
+      "runid2",
+      "srchvrs_ps_run2",
+      "TUW19-p3-f",
+      "bm25tuned_prf_p"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.7,
+    "pool_runs": [
+      "bm25base_rm3_p",
+      "idst_bert_p2",
+      "idst_bert_p3",
+      "TUW19-p2-f",
+      "bm25base_p",
+      "srchvrs_ps_run1",
+      "UNH_exDL_bm25",
+      "ms_duet_passage",
+      "TUW19-p1-f",
+      "idst_bert_pr1",
+      "runid2",
+      "idst_bert_pr2",
+      "bm25tuned_p",
+      "runid4",
+      "bm25tuned_prf_p",
+      "TUW19-p2-re",
+      "p_exp_bert",
+      "p_bert",
+      "ICT-CKNRM_B50",
+      "runid5",
+      "ICT-CKNRM_B",
+      "bm25base_ax_p",
+      "p_exp_rm3_bert",
+      "bm25tuned_rm3_p",
+      "bm25base_prf_p"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.8,
+    "pool_runs": [
+      "bm25base_prf_p",
+      "srchvrs_ps_run1",
+      "TUW19-p1-re",
+      "idst_bert_p3",
+      "runid2",
+      "idst_bert_p2",
+      "UNH_exDL_bm25",
+      "TUW19-p3-re",
+      "bm25base_rm3_p",
+      "ICT-CKNRM_B50",
+      "p_exp_bert",
+      "bm25tuned_rm3_p",
+      "runid3",
+      "TUA1-1",
+      "ICT-CKNRM_B",
+      "runid4",
+      "UNH_bm25",
+      "TUW19-p3-f",
+      "bm25tuned_ax_p",
+      "idst_bert_p1",
+      "bm25base_ax_p",
+      "ICT-BERT2",
+      "bm25base_p",
+      "bm25tuned_prf_p",
+      "test1",
+      "p_exp_rm3_bert",
+      "TUW19-p1-f",
+      "TUW19-p2-f",
+      "runid5"
+    ]
+  },
+  {
+    "iteration": 9,
+    "rate": 0.9,
+    "pool_runs": [
+      "runid2",
+      "ICT-BERT2",
+      "ICT-CKNRM_B",
+      "idst_bert_pr2",
+      "srchvrs_ps_run1",
+      "bm25base_p",
+      "ms_duet_passage",
+      "bm25tuned_ax_p",
+      "srchvrs_ps_run2",
+      "bm25base_prf_p",
+      "TUW19-p1-re",
+      "TUW19-p2-f",
+      "runid5",
+      "idst_bert_p1",
+      "idst_bert_p2",
+      "UNH_exDL_bm25",
+      "idst_bert_pr1",
+      "runid3",
+      "TUW19-p1-f",
+      "TUA1-1",
+      "UNH_bm25",
+      "TUW19-p3-f",
+      "test1",
+      "runid4",
+      "bm25base_rm3_p",
+      "bm25base_ax_p",
+      "TUW19-p2-re",
+      "ICT-CKNRM_B50",
+      "bm25tuned_p",
+      "p_exp_bert",
+      "bm25tuned_prf_p",
+      "p_exp_rm3_bert",
+      "TUW19-p3-re"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.03,
+    "pool_runs": [
+      "TUW19-p2-f"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.04,
+    "pool_runs": [
+      "runid4"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.05,
+    "pool_runs": [
+      "TUW19-p1-re"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.1,
+    "pool_runs": [
+      "test1",
+      "TUW19-p1-re",
+      "bm25tuned_rm3_p"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.2,
+    "pool_runs": [
+      "TUW19-p3-f",
+      "bm25tuned_p",
+      "runid5",
+      "p_bert",
+      "bm25tuned_ax_p",
+      "bm25base_rm3_p",
+      "srchvrs_ps_run2"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.3,
+    "pool_runs": [
+      "bm25tuned_prf_p",
+      "ICT-BERT2",
+      "bm25base_p",
+      "p_exp_bert",
+      "UNH_exDL_bm25",
+      "TUW19-p1-re",
+      "runid3",
+      "bm25base_rm3_p",
+      "TUW19-p2-re",
+      "TUA1-1",
+      "ICT-CKNRM_B50"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.4,
+    "pool_runs": [
+      "p_exp_bert",
+      "idst_bert_p3",
+      "runid3",
+      "srchvrs_ps_run1",
+      "TUW19-p2-f",
+      "bm25tuned_rm3_p",
+      "bm25tuned_prf_p",
+      "bm25base_rm3_p",
+      "srchvrs_ps_run2",
+      "ICT-CKNRM_B",
+      "runid2",
+      "p_bert",
+      "TUW19-p3-f",
+      "srchvrs_ps_run3"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.5,
+    "pool_runs": [
+      "idst_bert_pr2",
+      "ms_duet_passage",
+      "bm25tuned_prf_p",
+      "bm25base_p",
+      "TUA1-1",
+      "TUW19-p3-re",
+      "runid5",
+      "ICT-BERT2",
+      "p_bert",
+      "bm25base_ax_p",
+      "UNH_bm25",
+      "p_exp_rm3_bert",
+      "ICT-CKNRM_B",
+      "idst_bert_p3",
+      "bm25tuned_p",
+      "TUW19-p2-f",
+      "TUW19-p1-re",
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.6,
+    "pool_runs": [
+      "p_bert",
+      "idst_bert_p3",
+      "bm25base_ax_p",
+      "runid5",
+      "bm25base_p",
+      "runid3",
+      "ICT-CKNRM_B",
+      "bm25tuned_p",
+      "TUW19-p2-f",
+      "test1",
+      "UNH_bm25",
+      "srchvrs_ps_run1",
+      "idst_bert_pr2",
+      "UNH_exDL_bm25",
+      "TUA1-1",
+      "idst_bert_pr1",
+      "TUW19-p2-re",
+      "ICT-BERT2",
+      "bm25tuned_rm3_p",
+      "runid2",
+      "idst_bert_p1",
+      "TUW19-p3-f"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.7,
+    "pool_runs": [
+      "idst_bert_p1",
+      "ICT-BERT2",
+      "ICT-CKNRM_B",
+      "idst_bert_p2",
+      "UNH_bm25",
+      "UNH_exDL_bm25",
+      "bm25tuned_prf_p",
+      "runid2",
+      "runid4",
+      "idst_bert_p3",
+      "p_bert",
+      "srchvrs_ps_run1",
+      "TUW19-p1-f",
+      "p_exp_bert",
+      "test1",
+      "bm25tuned_ax_p",
+      "p_exp_rm3_bert",
+      "idst_bert_pr2",
+      "srchvrs_ps_run3",
+      "bm25tuned_rm3_p",
+      "TUW19-p1-re",
+      "ms_duet_passage",
+      "srchvrs_ps_run2",
+      "bm25base_ax_p",
+      "bm25base_p"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.8,
+    "pool_runs": [
+      "UNH_exDL_bm25",
+      "runid5",
+      "srchvrs_ps_run1",
+      "bm25tuned_rm3_p",
+      "p_exp_rm3_bert",
+      "TUW19-p3-re",
+      "TUW19-p1-re",
+      "idst_bert_pr2",
+      "runid4",
+      "bm25tuned_ax_p",
+      "ms_duet_passage",
+      "test1",
+      "TUW19-p3-f",
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run3",
+      "bm25base_prf_p",
+      "runid3",
+      "bm25tuned_p",
+      "bm25base_ax_p",
+      "runid2",
+      "TUW19-p2-f",
+      "UNH_bm25",
+      "p_bert",
+      "TUW19-p1-f",
+      "ICT-CKNRM_B50",
+      "idst_bert_p3",
+      "bm25base_p",
+      "TUA1-1",
+      "bm25base_rm3_p"
+    ]
+  },
+  {
+    "iteration": 10,
+    "rate": 0.9,
+    "pool_runs": [
+      "UNH_bm25",
+      "idst_bert_pr2",
+      "idst_bert_pr1",
+      "UNH_exDL_bm25",
+      "bm25tuned_p",
+      "bm25base_prf_p",
+      "TUW19-p1-f",
+      "runid5",
+      "TUW19-p1-re",
+      "idst_bert_p2",
+      "bm25base_rm3_p",
+      "TUW19-p2-f",
+      "srchvrs_ps_run1",
+      "bm25tuned_prf_p",
+      "idst_bert_p1",
+      "TUW19-p2-re",
+      "test1",
+      "srchvrs_ps_run2",
+      "srchvrs_ps_run3",
+      "runid2",
+      "idst_bert_p3",
+      "TUW19-p3-re",
+      "runid3",
+      "ICT-CKNRM_B",
+      "runid4",
+      "p_exp_rm3_bert",
+      "p_exp_bert",
+      "ICT-CKNRM_B50",
+      "TUA1-1",
+      "TUW19-p3-f",
+      "bm25base_p",
+      "bm25base_ax_p",
+      "ms_duet_passage"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.03,
+    "pool_runs": [
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.04,
+    "pool_runs": [
+      "TUW19-p1-f"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.05,
+    "pool_runs": [
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.1,
+    "pool_runs": [
+      "bm25base_p",
+      "test1",
+      "ICT-BERT2"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.2,
+    "pool_runs": [
+      "ms_duet_passage",
+      "bm25base_p",
+      "bm25tuned_ax_p",
+      "runid5",
+      "UNH_bm25",
+      "TUW19-p2-re",
+      "idst_bert_pr2"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.3,
+    "pool_runs": [
+      "idst_bert_p2",
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run3",
+      "TUW19-p1-f",
+      "TUW19-p3-re",
+      "bm25tuned_rm3_p",
+      "test1",
+      "runid5",
+      "TUW19-p2-f",
+      "p_exp_bert",
+      "p_exp_rm3_bert"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.4,
+    "pool_runs": [
+      "bm25base_rm3_p",
+      "UNH_exDL_bm25",
+      "UNH_bm25",
+      "TUA1-1",
+      "idst_bert_pr2",
+      "ICT-BERT2",
+      "runid5",
+      "bm25tuned_prf_p",
+      "bm25base_p",
+      "ICT-CKNRM_B",
+      "bm25base_ax_p",
+      "runid2",
+      "idst_bert_p1",
+      "p_exp_rm3_bert"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.5,
+    "pool_runs": [
+      "runid5",
+      "bm25base_rm3_p",
+      "TUW19-p1-f",
+      "UNH_bm25",
+      "srchvrs_ps_run3",
+      "ICT-BERT2",
+      "bm25base_prf_p",
+      "bm25base_p",
+      "srchvrs_ps_run1",
+      "idst_bert_p2",
+      "bm25tuned_prf_p",
+      "TUW19-p1-re",
+      "bm25tuned_ax_p",
+      "srchvrs_ps_run2",
+      "runid4",
+      "ICT-CKNRM_B50",
+      "TUW19-p2-re",
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.6,
+    "pool_runs": [
+      "srchvrs_ps_run1",
+      "p_exp_rm3_bert",
+      "srchvrs_ps_run3",
+      "TUW19-p2-re",
+      "TUW19-p2-f",
+      "bm25tuned_p",
+      "srchvrs_ps_run2",
+      "ICT-CKNRM_B50",
+      "idst_bert_p2",
+      "runid4",
+      "ICT-CKNRM_B",
+      "UNH_exDL_bm25",
+      "p_exp_bert",
+      "bm25base_rm3_p",
+      "TUW19-p3-re",
+      "bm25tuned_prf_p",
+      "idst_bert_p3",
+      "runid3",
+      "ms_duet_passage",
+      "bm25base_p",
+      "bm25base_ax_p",
+      "runid5"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.7,
+    "pool_runs": [
+      "TUW19-p3-f",
+      "bm25base_ax_p",
+      "p_exp_rm3_bert",
+      "UNH_exDL_bm25",
+      "runid2",
+      "TUW19-p1-re",
+      "runid5",
+      "UNH_bm25",
+      "TUW19-p3-re",
+      "srchvrs_ps_run2",
+      "runid4",
+      "idst_bert_pr1",
+      "p_exp_bert",
+      "idst_bert_pr2",
+      "test1",
+      "ICT-CKNRM_B",
+      "ICT-CKNRM_B50",
+      "bm25tuned_p",
+      "bm25base_p",
+      "runid3",
+      "ms_duet_passage",
+      "TUW19-p2-f",
+      "TUW19-p1-f",
+      "bm25tuned_ax_p",
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.8,
+    "pool_runs": [
+      "TUW19-p1-f",
+      "ms_duet_passage",
+      "runid5",
+      "bm25base_rm3_p",
+      "p_exp_rm3_bert",
+      "idst_bert_pr2",
+      "bm25base_prf_p",
+      "bm25tuned_prf_p",
+      "srchvrs_ps_run1",
+      "p_bert",
+      "TUW19-p2-re",
+      "UNH_bm25",
+      "idst_bert_pr1",
+      "idst_bert_p2",
+      "bm25tuned_p",
+      "UNH_exDL_bm25",
+      "TUA1-1",
+      "runid3",
+      "bm25base_p",
+      "TUW19-p1-re",
+      "bm25tuned_ax_p",
+      "bm25tuned_rm3_p",
+      "TUW19-p3-re",
+      "test1",
+      "srchvrs_ps_run2",
+      "TUW19-p3-f",
+      "runid4",
+      "p_exp_bert",
+      "runid2"
+    ]
+  },
+  {
+    "iteration": 11,
+    "rate": 0.9,
+    "pool_runs": [
+      "bm25tuned_rm3_p",
+      "runid3",
+      "UNH_bm25",
+      "ICT-CKNRM_B",
+      "bm25base_p",
+      "bm25tuned_p",
+      "p_exp_rm3_bert",
+      "ms_duet_passage",
+      "bm25tuned_ax_p",
+      "TUW19-p3-re",
+      "TUW19-p2-f",
+      "runid2",
+      "runid5",
+      "bm25base_rm3_p",
+      "srchvrs_ps_run1",
+      "srchvrs_ps_run3",
+      "TUA1-1",
+      "runid4",
+      "TUW19-p2-re",
+      "ICT-BERT2",
+      "test1",
+      "p_exp_bert",
+      "p_bert",
+      "ICT-CKNRM_B50",
+      "srchvrs_ps_run2",
+      "TUW19-p3-f",
+      "TUW19-p1-re",
+      "idst_bert_pr2",
+      "bm25base_prf_p",
+      "TUW19-p1-f",
+      "idst_bert_pr1",
+      "idst_bert_p1",
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.03,
+    "pool_runs": [
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.04,
+    "pool_runs": [
+      "ICT-CKNRM_B50"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.05,
+    "pool_runs": [
+      "p_exp_bert"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.1,
+    "pool_runs": [
+      "TUW19-p2-re",
+      "bm25base_p",
+      "TUW19-p2-f"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.2,
+    "pool_runs": [
+      "UNH_exDL_bm25",
+      "TUA1-1",
+      "runid4",
+      "idst_bert_p1",
+      "bm25base_ax_p",
+      "TUW19-p3-re",
+      "bm25base_p"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.3,
+    "pool_runs": [
+      "TUA1-1",
+      "ICT-BERT2",
+      "UNH_bm25",
+      "p_exp_bert",
+      "TUW19-p2-re",
+      "runid3",
+      "p_bert",
+      "TUW19-p3-re",
+      "srchvrs_ps_run1",
+      "idst_bert_p2",
+      "bm25base_p"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.4,
+    "pool_runs": [
+      "bm25tuned_ax_p",
+      "bm25base_prf_p",
+      "ICT-BERT2",
+      "p_exp_rm3_bert",
+      "bm25base_rm3_p",
+      "runid4",
+      "UNH_bm25",
+      "TUW19-p1-re",
+      "bm25tuned_prf_p",
+      "p_exp_bert",
+      "ms_duet_passage",
+      "idst_bert_p3",
+      "p_bert",
+      "runid5"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.5,
+    "pool_runs": [
+      "UNH_bm25",
+      "ms_duet_passage",
+      "runid2",
+      "idst_bert_pr2",
+      "p_exp_bert",
+      "srchvrs_ps_run1",
+      "bm25tuned_prf_p",
+      "idst_bert_p1",
+      "TUW19-p1-re",
+      "TUW19-p3-re",
+      "idst_bert_p2",
+      "runid4",
+      "p_bert",
+      "bm25base_prf_p",
+      "runid5",
+      "ICT-CKNRM_B50",
+      "bm25base_ax_p",
+      "srchvrs_ps_run2"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.6,
+    "pool_runs": [
+      "UNH_exDL_bm25",
+      "bm25tuned_ax_p",
+      "idst_bert_p3",
+      "bm25base_rm3_p",
+      "ICT-CKNRM_B50",
+      "TUA1-1",
+      "TUW19-p3-f",
+      "bm25tuned_rm3_p",
+      "TUW19-p2-re",
+      "runid2",
+      "TUW19-p1-f",
+      "bm25tuned_prf_p",
+      "srchvrs_ps_run1",
+      "bm25tuned_p",
+      "srchvrs_ps_run2",
+      "p_exp_rm3_bert",
+      "bm25base_p",
+      "TUW19-p3-re",
+      "idst_bert_p2",
+      "idst_bert_pr2",
+      "idst_bert_pr1",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.7,
+    "pool_runs": [
+      "runid4",
+      "TUA1-1",
+      "idst_bert_p2",
+      "bm25base_p",
+      "srchvrs_ps_run3",
+      "runid3",
+      "p_exp_bert",
+      "runid2",
+      "test1",
+      "ICT-CKNRM_B50",
+      "TUW19-p3-f",
+      "ICT-CKNRM_B",
+      "bm25base_ax_p",
+      "TUW19-p2-f",
+      "TUW19-p1-f",
+      "bm25tuned_rm3_p",
+      "p_bert",
+      "UNH_bm25",
+      "UNH_exDL_bm25",
+      "idst_bert_pr2",
+      "TUW19-p2-re",
+      "idst_bert_pr1",
+      "bm25tuned_p",
+      "srchvrs_ps_run2",
+      "ICT-BERT2"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.8,
+    "pool_runs": [
+      "bm25tuned_ax_p",
+      "ICT-CKNRM_B50",
+      "srchvrs_ps_run2",
+      "bm25base_prf_p",
+      "idst_bert_p3",
+      "runid4",
+      "bm25base_p",
+      "bm25tuned_rm3_p",
+      "p_bert",
+      "idst_bert_pr2",
+      "UNH_exDL_bm25",
+      "srchvrs_ps_run3",
+      "runid5",
+      "srchvrs_ps_run1",
+      "TUW19-p2-re",
+      "bm25tuned_prf_p",
+      "TUW19-p2-f",
+      "bm25base_rm3_p",
+      "bm25base_ax_p",
+      "TUW19-p3-re",
+      "bm25tuned_p",
+      "ms_duet_passage",
+      "test1",
+      "runid3",
+      "runid2",
+      "p_exp_bert",
+      "idst_bert_p1",
+      "TUA1-1",
+      "p_exp_rm3_bert"
+    ]
+  },
+  {
+    "iteration": 12,
+    "rate": 0.9,
+    "pool_runs": [
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run2",
+      "TUW19-p2-f",
+      "ms_duet_passage",
+      "TUW19-p1-f",
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run1",
+      "TUW19-p2-re",
+      "p_exp_rm3_bert",
+      "bm25base_ax_p",
+      "bm25base_prf_p",
+      "idst_bert_p2",
+      "UNH_exDL_bm25",
+      "TUW19-p3-f",
+      "idst_bert_pr2",
+      "bm25tuned_prf_p",
+      "bm25tuned_p",
+      "runid5",
+      "ICT-CKNRM_B50",
+      "runid3",
+      "bm25tuned_ax_p",
+      "runid4",
+      "TUW19-p3-re",
+      "test1",
+      "p_bert",
+      "TUW19-p1-re",
+      "runid2",
+      "p_exp_bert",
+      "UNH_bm25",
+      "idst_bert_p3",
+      "ICT-BERT2",
+      "idst_bert_p1",
+      "bm25tuned_rm3_p"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.03,
+    "pool_runs": [
+      "bm25tuned_p"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.04,
+    "pool_runs": [
+      "idst_bert_pr1"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.05,
+    "pool_runs": [
+      "p_exp_bert"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.1,
+    "pool_runs": [
+      "UNH_exDL_bm25",
+      "runid3",
+      "runid2"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.2,
+    "pool_runs": [
+      "ICT-BERT2",
+      "runid3",
+      "TUW19-p3-f",
+      "bm25tuned_ax_p",
+      "srchvrs_ps_run2",
+      "p_exp_bert",
+      "bm25tuned_rm3_p"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.3,
+    "pool_runs": [
+      "ICT-CKNRM_B",
+      "bm25tuned_rm3_p",
+      "srchvrs_ps_run3",
+      "bm25tuned_ax_p",
+      "runid2",
+      "idst_bert_p1",
+      "TUW19-p3-f",
+      "TUW19-p2-f",
+      "bm25base_p",
+      "bm25base_ax_p",
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.4,
+    "pool_runs": [
+      "srchvrs_ps_run3",
+      "bm25tuned_prf_p",
+      "bm25tuned_ax_p",
+      "idst_bert_p3",
+      "TUW19-p1-re",
+      "TUW19-p3-re",
+      "ms_duet_passage",
+      "idst_bert_p1",
+      "bm25tuned_p",
+      "p_exp_rm3_bert",
+      "runid2",
+      "p_exp_bert",
+      "ICT-BERT2",
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.5,
+    "pool_runs": [
+      "bm25tuned_p",
+      "idst_bert_pr1",
+      "p_exp_bert",
+      "runid5",
+      "test1",
+      "ms_duet_passage",
+      "UNH_exDL_bm25",
+      "idst_bert_p1",
+      "idst_bert_pr2",
+      "TUW19-p2-f",
+      "TUW19-p1-re",
+      "ICT-BERT2",
+      "bm25base_p",
+      "TUW19-p3-re",
+      "bm25tuned_rm3_p",
+      "srchvrs_ps_run2",
+      "TUA1-1",
+      "srchvrs_ps_run3"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.6,
+    "pool_runs": [
+      "idst_bert_pr2",
+      "bm25base_ax_p",
+      "ICT-CKNRM_B",
+      "p_exp_bert",
+      "idst_bert_p1",
+      "srchvrs_ps_run2",
+      "runid3",
+      "idst_bert_p3",
+      "srchvrs_ps_run3",
+      "ICT-BERT2",
+      "TUW19-p3-re",
+      "p_bert",
+      "UNH_exDL_bm25",
+      "UNH_bm25",
+      "TUW19-p2-f",
+      "ICT-CKNRM_B50",
+      "bm25base_p",
+      "test1",
+      "bm25tuned_prf_p",
+      "bm25tuned_p",
+      "TUA1-1",
+      "bm25base_rm3_p"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.7,
+    "pool_runs": [
+      "UNH_exDL_bm25",
+      "TUW19-p2-re",
+      "srchvrs_ps_run2",
+      "idst_bert_pr2",
+      "TUW19-p2-f",
+      "bm25base_prf_p",
+      "bm25base_p",
+      "bm25base_ax_p",
+      "runid2",
+      "idst_bert_p3",
+      "srchvrs_ps_run1",
+      "test1",
+      "TUA1-1",
+      "ICT-CKNRM_B",
+      "TUW19-p1-f",
+      "idst_bert_p2",
+      "bm25tuned_rm3_p",
+      "runid3",
+      "srchvrs_ps_run3",
+      "ms_duet_passage",
+      "TUW19-p1-re",
+      "UNH_bm25",
+      "bm25tuned_p",
+      "bm25tuned_prf_p",
+      "runid4"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.8,
+    "pool_runs": [
+      "TUW19-p1-re",
+      "test1",
+      "bm25tuned_ax_p",
+      "UNH_exDL_bm25",
+      "runid4",
+      "TUW19-p1-f",
+      "UNH_bm25",
+      "idst_bert_p1",
+      "idst_bert_pr1",
+      "TUA1-1",
+      "bm25tuned_p",
+      "runid2",
+      "idst_bert_p2",
+      "bm25tuned_rm3_p",
+      "runid5",
+      "ICT-CKNRM_B50",
+      "p_exp_rm3_bert",
+      "ICT-BERT2",
+      "p_exp_bert",
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run1",
+      "bm25base_ax_p",
+      "TUW19-p3-f",
+      "bm25tuned_prf_p",
+      "p_bert",
+      "bm25base_rm3_p",
+      "bm25base_p",
+      "runid3",
+      "TUW19-p2-re"
+    ]
+  },
+  {
+    "iteration": 13,
+    "rate": 0.9,
+    "pool_runs": [
+      "bm25base_ax_p",
+      "ICT-BERT2",
+      "ICT-CKNRM_B50",
+      "UNH_exDL_bm25",
+      "bm25base_rm3_p",
+      "runid4",
+      "srchvrs_ps_run2",
+      "test1",
+      "runid5",
+      "bm25tuned_p",
+      "p_exp_bert",
+      "ms_duet_passage",
+      "runid2",
+      "srchvrs_ps_run3",
+      "runid3",
+      "TUW19-p2-f",
+      "srchvrs_ps_run1",
+      "TUW19-p1-re",
+      "TUW19-p1-f",
+      "bm25tuned_prf_p",
+      "idst_bert_p1",
+      "p_exp_rm3_bert",
+      "idst_bert_pr2",
+      "idst_bert_p2",
+      "UNH_bm25",
+      "TUW19-p3-re",
+      "TUA1-1",
+      "bm25base_prf_p",
+      "p_bert",
+      "ICT-CKNRM_B",
+      "idst_bert_pr1",
+      "idst_bert_p3",
+      "TUW19-p2-re"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.03,
+    "pool_runs": [
+      "runid2"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.04,
+    "pool_runs": [
+      "idst_bert_pr2"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.05,
+    "pool_runs": [
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.1,
+    "pool_runs": [
+      "p_bert",
+      "TUW19-p1-f",
+      "idst_bert_p3"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.2,
+    "pool_runs": [
+      "bm25tuned_prf_p",
+      "bm25base_prf_p",
+      "runid3",
+      "TUW19-p1-f",
+      "TUW19-p3-f",
+      "srchvrs_ps_run3",
+      "test1"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.3,
+    "pool_runs": [
+      "runid2",
+      "bm25base_prf_p",
+      "TUW19-p2-f",
+      "p_bert",
+      "bm25tuned_rm3_p",
+      "TUW19-p3-f",
+      "p_exp_rm3_bert",
+      "runid4",
+      "idst_bert_p3",
+      "ICT-BERT2",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.4,
+    "pool_runs": [
+      "TUW19-p1-re",
+      "bm25base_prf_p",
+      "ICT-CKNRM_B50",
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run2",
+      "ICT-BERT2",
+      "TUW19-p2-re",
+      "idst_bert_pr2",
+      "test1",
+      "bm25tuned_prf_p",
+      "idst_bert_p2",
+      "bm25tuned_p",
+      "p_exp_bert",
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.5,
+    "pool_runs": [
+      "bm25tuned_ax_p",
+      "idst_bert_p3",
+      "UNH_exDL_bm25",
+      "test1",
+      "runid4",
+      "p_exp_bert",
+      "bm25tuned_rm3_p",
+      "bm25base_prf_p",
+      "bm25base_p",
+      "ICT-CKNRM_B50",
+      "idst_bert_pr2",
+      "p_exp_rm3_bert",
+      "TUW19-p3-re",
+      "idst_bert_p1",
+      "TUW19-p3-f",
+      "idst_bert_pr1",
+      "ms_duet_passage",
+      "ICT-CKNRM_B"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.6,
+    "pool_runs": [
+      "runid2",
+      "p_exp_rm3_bert",
+      "bm25base_p",
+      "runid5",
+      "TUW19-p2-re",
+      "srchvrs_ps_run3",
+      "p_bert",
+      "bm25base_ax_p",
+      "idst_bert_pr1",
+      "bm25tuned_prf_p",
+      "srchvrs_ps_run2",
+      "TUW19-p2-f",
+      "TUW19-p1-re",
+      "bm25base_prf_p",
+      "test1",
+      "bm25base_rm3_p",
+      "UNH_exDL_bm25",
+      "TUW19-p3-f",
+      "TUW19-p1-f",
+      "ICT-BERT2",
+      "TUW19-p3-re",
+      "idst_bert_p3"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.7,
+    "pool_runs": [
+      "TUW19-p1-f",
+      "TUW19-p3-re",
+      "bm25tuned_prf_p",
+      "ICT-CKNRM_B50",
+      "p_exp_bert",
+      "UNH_exDL_bm25",
+      "TUW19-p1-re",
+      "ICT-CKNRM_B",
+      "bm25base_prf_p",
+      "ms_duet_passage",
+      "ICT-BERT2",
+      "test1",
+      "bm25base_p",
+      "idst_bert_p1",
+      "TUW19-p2-re",
+      "bm25tuned_rm3_p",
+      "srchvrs_ps_run1",
+      "runid3",
+      "bm25tuned_p",
+      "runid5",
+      "idst_bert_p3",
+      "idst_bert_pr2",
+      "runid2",
+      "srchvrs_ps_run2",
+      "idst_bert_pr1"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.8,
+    "pool_runs": [
+      "runid2",
+      "bm25tuned_p",
+      "ICT-BERT2",
+      "TUW19-p1-re",
+      "ICT-CKNRM_B",
+      "bm25tuned_ax_p",
+      "UNH_exDL_bm25",
+      "idst_bert_p1",
+      "idst_bert_pr2",
+      "runid3",
+      "srchvrs_ps_run2",
+      "bm25base_rm3_p",
+      "ICT-CKNRM_B50",
+      "p_bert",
+      "p_exp_rm3_bert",
+      "test1",
+      "bm25base_ax_p",
+      "ms_duet_passage",
+      "idst_bert_p2",
+      "UNH_bm25",
+      "TUW19-p2-re",
+      "srchvrs_ps_run3",
+      "bm25base_p",
+      "bm25base_prf_p",
+      "TUW19-p3-f",
+      "srchvrs_ps_run1",
+      "TUW19-p3-re",
+      "runid4",
+      "idst_bert_p3"
+    ]
+  },
+  {
+    "iteration": 14,
+    "rate": 0.9,
+    "pool_runs": [
+      "srchvrs_ps_run1",
+      "bm25tuned_p",
+      "TUW19-p3-f",
+      "srchvrs_ps_run2",
+      "p_bert",
+      "bm25tuned_ax_p",
+      "runid3",
+      "ICT-CKNRM_B50",
+      "idst_bert_p3",
+      "ICT-BERT2",
+      "TUW19-p2-re",
+      "UNH_exDL_bm25",
+      "TUW19-p1-f",
+      "TUA1-1",
+      "TUW19-p3-re",
+      "runid4",
+      "bm25base_rm3_p",
+      "bm25base_p",
+      "ICT-CKNRM_B",
+      "bm25tuned_prf_p",
+      "TUW19-p1-re",
+      "idst_bert_pr1",
+      "p_exp_rm3_bert",
+      "idst_bert_p2",
+      "bm25tuned_rm3_p",
+      "p_exp_bert",
+      "test1",
+      "runid5",
+      "bm25base_ax_p",
+      "idst_bert_p1",
+      "bm25base_prf_p",
+      "srchvrs_ps_run3",
+      "UNH_bm25"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.03,
+    "pool_runs": [
+      "UNH_bm25"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.04,
+    "pool_runs": [
+      "bm25base_ax_p"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.05,
+    "pool_runs": [
+      "srchvrs_ps_run3"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.1,
+    "pool_runs": [
+      "TUW19-p2-re",
+      "runid4",
+      "test1"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.2,
+    "pool_runs": [
+      "bm25base_ax_p",
+      "bm25tuned_prf_p",
+      "p_exp_rm3_bert",
+      "bm25base_rm3_p",
+      "TUW19-p2-re",
+      "bm25tuned_p",
+      "ICT-CKNRM_B"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.3,
+    "pool_runs": [
+      "idst_bert_p2",
+      "TUW19-p1-re",
+      "bm25base_p",
+      "runid4",
+      "ICT-BERT2",
+      "idst_bert_pr2",
+      "ms_duet_passage",
+      "p_exp_bert",
+      "idst_bert_pr1",
+      "bm25base_rm3_p",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.4,
+    "pool_runs": [
+      "ms_duet_passage",
+      "runid4",
+      "TUA1-1",
+      "p_exp_rm3_bert",
+      "runid3",
+      "bm25tuned_rm3_p",
+      "ICT-BERT2",
+      "bm25tuned_prf_p",
+      "bm25base_p",
+      "TUW19-p3-f",
+      "srchvrs_ps_run3",
+      "ICT-CKNRM_B",
+      "TUW19-p1-f",
+      "UNH_exDL_bm25"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.5,
+    "pool_runs": [
+      "ICT-CKNRM_B",
+      "idst_bert_p3",
+      "UNH_exDL_bm25",
+      "bm25tuned_prf_p",
+      "TUW19-p2-re",
+      "srchvrs_ps_run1",
+      "p_exp_bert",
+      "idst_bert_pr1",
+      "runid2",
+      "UNH_bm25",
+      "idst_bert_pr2",
+      "bm25tuned_ax_p",
+      "TUW19-p1-re",
+      "bm25tuned_p",
+      "bm25base_ax_p",
+      "srchvrs_ps_run2",
+      "idst_bert_p2",
+      "bm25tuned_rm3_p"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.6,
+    "pool_runs": [
+      "ICT-CKNRM_B",
+      "bm25tuned_ax_p",
+      "srchvrs_ps_run3",
+      "idst_bert_p1",
+      "runid4",
+      "runid2",
+      "ICT-BERT2",
+      "ms_duet_passage",
+      "bm25tuned_rm3_p",
+      "runid3",
+      "bm25base_ax_p",
+      "srchvrs_ps_run2",
+      "TUW19-p3-re",
+      "runid5",
+      "idst_bert_pr1",
+      "idst_bert_p3",
+      "TUA1-1",
+      "UNH_bm25",
+      "srchvrs_ps_run1",
+      "bm25tuned_prf_p",
+      "TUW19-p1-re",
+      "bm25tuned_p"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.7,
+    "pool_runs": [
+      "TUW19-p2-re",
+      "UNH_bm25",
+      "ICT-BERT2",
+      "ICT-CKNRM_B50",
+      "bm25tuned_prf_p",
+      "bm25base_ax_p",
+      "bm25tuned_ax_p",
+      "srchvrs_ps_run2",
+      "idst_bert_p1",
+      "p_bert",
+      "bm25tuned_rm3_p",
+      "TUW19-p1-f",
+      "idst_bert_pr2",
+      "UNH_exDL_bm25",
+      "runid4",
+      "ICT-CKNRM_B",
+      "bm25base_p",
+      "idst_bert_pr1",
+      "srchvrs_ps_run3",
+      "p_exp_rm3_bert",
+      "runid3",
+      "bm25base_prf_p",
+      "TUW19-p3-f",
+      "bm25base_rm3_p",
+      "p_exp_bert"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.8,
+    "pool_runs": [
+      "TUW19-p3-re",
+      "idst_bert_p3",
+      "bm25base_p",
+      "TUW19-p2-f",
+      "ms_duet_passage",
+      "srchvrs_ps_run1",
+      "idst_bert_pr1",
+      "TUW19-p1-re",
+      "idst_bert_pr2",
+      "p_exp_bert",
+      "TUW19-p1-f",
+      "runid4",
+      "TUW19-p2-re",
+      "bm25tuned_ax_p",
+      "p_exp_rm3_bert",
+      "runid3",
+      "TUW19-p3-f",
+      "bm25base_rm3_p",
+      "bm25tuned_prf_p",
+      "runid2",
+      "ICT-BERT2",
+      "bm25base_ax_p",
+      "ICT-CKNRM_B50",
+      "UNH_bm25",
+      "srchvrs_ps_run3",
+      "UNH_exDL_bm25",
+      "bm25tuned_rm3_p",
+      "idst_bert_p2",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 15,
+    "rate": 0.9,
+    "pool_runs": [
+      "UNH_bm25",
+      "idst_bert_pr1",
+      "bm25base_ax_p",
+      "TUW19-p2-re",
+      "bm25base_rm3_p",
+      "ICT-CKNRM_B50",
+      "TUW19-p1-re",
+      "TUW19-p3-re",
+      "TUW19-p3-f",
+      "idst_bert_p3",
+      "ICT-CKNRM_B",
+      "runid5",
+      "idst_bert_p1",
+      "idst_bert_pr2",
+      "bm25base_prf_p",
+      "UNH_exDL_bm25",
+      "ICT-BERT2",
+      "bm25base_p",
+      "ms_duet_passage",
+      "runid4",
+      "srchvrs_ps_run1",
+      "bm25tuned_prf_p",
+      "srchvrs_ps_run2",
+      "srchvrs_ps_run3",
+      "bm25tuned_ax_p",
+      "test1",
+      "TUW19-p1-f",
+      "idst_bert_p2",
+      "runid3",
+      "p_exp_rm3_bert",
+      "p_exp_bert",
+      "bm25tuned_p",
+      "TUA1-1"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.03,
+    "pool_runs": [
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.04,
+    "pool_runs": [
+      "bm25base_prf_p"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.05,
+    "pool_runs": [
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.1,
+    "pool_runs": [
+      "TUW19-p1-f",
+      "srchvrs_ps_run2",
+      "bm25base_rm3_p"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.2,
+    "pool_runs": [
+      "TUW19-p3-f",
+      "idst_bert_p3",
+      "ms_duet_passage",
+      "p_bert",
+      "idst_bert_pr1",
+      "TUW19-p1-re",
+      "srchvrs_ps_run2"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.3,
+    "pool_runs": [
+      "test1",
+      "TUW19-p2-f",
+      "bm25tuned_ax_p",
+      "idst_bert_p1",
+      "TUA1-1",
+      "bm25tuned_prf_p",
+      "ICT-BERT2",
+      "srchvrs_ps_run1",
+      "TUW19-p3-f",
+      "idst_bert_p2",
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.4,
+    "pool_runs": [
+      "UNH_exDL_bm25",
+      "p_exp_rm3_bert",
+      "TUW19-p3-f",
+      "idst_bert_p3",
+      "test1",
+      "ICT-CKNRM_B50",
+      "srchvrs_ps_run3",
+      "bm25base_prf_p",
+      "TUA1-1",
+      "runid2",
+      "srchvrs_ps_run2",
+      "runid3",
+      "runid4",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.5,
+    "pool_runs": [
+      "bm25base_p",
+      "test1",
+      "bm25tuned_prf_p",
+      "idst_bert_p1",
+      "TUW19-p2-f",
+      "ICT-CKNRM_B",
+      "runid2",
+      "TUW19-p2-re",
+      "TUW19-p1-re",
+      "bm25tuned_rm3_p",
+      "ms_duet_passage",
+      "UNH_bm25",
+      "p_exp_bert",
+      "TUA1-1",
+      "idst_bert_pr1",
+      "bm25tuned_ax_p",
+      "srchvrs_ps_run2",
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.6,
+    "pool_runs": [
+      "TUW19-p2-re",
+      "bm25base_rm3_p",
+      "TUA1-1",
+      "idst_bert_p3",
+      "test1",
+      "srchvrs_ps_run3",
+      "ICT-CKNRM_B50",
+      "ms_duet_passage",
+      "TUW19-p1-f",
+      "bm25tuned_prf_p",
+      "TUW19-p3-f",
+      "idst_bert_p1",
+      "p_bert",
+      "TUW19-p3-re",
+      "ICT-CKNRM_B",
+      "UNH_exDL_bm25",
+      "idst_bert_pr2",
+      "bm25tuned_rm3_p",
+      "bm25base_ax_p",
+      "UNH_bm25",
+      "runid5",
+      "TUW19-p2-f"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.7,
+    "pool_runs": [
+      "bm25tuned_prf_p",
+      "TUW19-p1-f",
+      "bm25tuned_rm3_p",
+      "bm25base_ax_p",
+      "TUW19-p3-f",
+      "srchvrs_ps_run1",
+      "TUW19-p2-re",
+      "idst_bert_p2",
+      "p_bert",
+      "idst_bert_p1",
+      "p_exp_bert",
+      "ICT-CKNRM_B50",
+      "bm25base_p",
+      "idst_bert_p3",
+      "bm25tuned_p",
+      "runid5",
+      "idst_bert_pr1",
+      "ICT-BERT2",
+      "idst_bert_pr2",
+      "srchvrs_ps_run3",
+      "bm25tuned_ax_p",
+      "p_exp_rm3_bert",
+      "ms_duet_passage",
+      "UNH_bm25",
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.8,
+    "pool_runs": [
+      "ICT-BERT2",
+      "TUW19-p2-re",
+      "bm25base_ax_p",
+      "idst_bert_p1",
+      "runid3",
+      "srchvrs_ps_run3",
+      "TUW19-p1-f",
+      "test1",
+      "UNH_bm25",
+      "TUA1-1",
+      "runid5",
+      "srchvrs_ps_run1",
+      "p_exp_rm3_bert",
+      "srchvrs_ps_run2",
+      "idst_bert_pr2",
+      "bm25base_prf_p",
+      "TUW19-p3-re",
+      "p_exp_bert",
+      "TUW19-p2-f",
+      "idst_bert_pr1",
+      "runid2",
+      "idst_bert_p2",
+      "idst_bert_p3",
+      "TUW19-p1-re",
+      "runid4",
+      "bm25tuned_rm3_p",
+      "bm25tuned_p",
+      "ICT-CKNRM_B50",
+      "bm25base_rm3_p"
+    ]
+  },
+  {
+    "iteration": 16,
+    "rate": 0.9,
+    "pool_runs": [
+      "TUW19-p1-re",
+      "bm25tuned_prf_p",
+      "srchvrs_ps_run2",
+      "p_bert",
+      "bm25base_prf_p",
+      "idst_bert_pr1",
+      "TUW19-p3-f",
+      "p_exp_rm3_bert",
+      "idst_bert_p3",
+      "srchvrs_ps_run3",
+      "ICT-CKNRM_B50",
+      "ICT-CKNRM_B",
+      "test1",
+      "UNH_exDL_bm25",
+      "ms_duet_passage",
+      "TUW19-p3-re",
+      "TUW19-p2-re",
+      "idst_bert_pr2",
+      "idst_bert_p1",
+      "bm25tuned_p",
+      "idst_bert_p2",
+      "TUW19-p2-f",
+      "srchvrs_ps_run1",
+      "bm25base_rm3_p",
+      "runid2",
+      "p_exp_bert",
+      "bm25tuned_ax_p",
+      "runid3",
+      "bm25base_ax_p",
+      "TUA1-1",
+      "bm25tuned_rm3_p",
+      "ICT-BERT2",
+      "runid5"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.03,
+    "pool_runs": [
+      "ICT-BERT2"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.04,
+    "pool_runs": [
+      "runid4"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.05,
+    "pool_runs": [
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.1,
+    "pool_runs": [
+      "ICT-CKNRM_B50",
+      "bm25base_rm3_p",
+      "srchvrs_ps_run2"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.2,
+    "pool_runs": [
+      "idst_bert_p1",
+      "p_exp_bert",
+      "test1",
+      "idst_bert_p2",
+      "ICT-CKNRM_B50",
+      "p_exp_rm3_bert",
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.3,
+    "pool_runs": [
+      "bm25base_ax_p",
+      "srchvrs_ps_run1",
+      "p_exp_bert",
+      "runid5",
+      "bm25base_rm3_p",
+      "idst_bert_p1",
+      "bm25base_prf_p",
+      "bm25tuned_prf_p",
+      "runid3",
+      "TUW19-p1-f",
+      "ICT-CKNRM_B50"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.4,
+    "pool_runs": [
+      "idst_bert_p1",
+      "UNH_exDL_bm25",
+      "bm25tuned_p",
+      "TUW19-p1-re",
+      "idst_bert_p3",
+      "bm25tuned_prf_p",
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run3",
+      "TUW19-p3-re",
+      "bm25base_prf_p",
+      "p_exp_rm3_bert",
+      "runid2",
+      "TUW19-p2-re",
+      "TUW19-p3-f"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.5,
+    "pool_runs": [
+      "p_exp_rm3_bert",
+      "ICT-CKNRM_B50",
+      "bm25base_ax_p",
+      "TUW19-p2-re",
+      "ICT-BERT2",
+      "idst_bert_p3",
+      "ICT-CKNRM_B",
+      "bm25tuned_prf_p",
+      "idst_bert_p2",
+      "p_bert",
+      "test1",
+      "TUW19-p1-f",
+      "TUW19-p2-f",
+      "TUW19-p3-f",
+      "TUW19-p3-re",
+      "runid5",
+      "idst_bert_pr1",
+      "bm25tuned_p"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.6,
+    "pool_runs": [
+      "srchvrs_ps_run3",
+      "UNH_exDL_bm25",
+      "bm25base_prf_p",
+      "ICT-CKNRM_B50",
+      "TUA1-1",
+      "idst_bert_pr1",
+      "runid5",
+      "bm25base_p",
+      "p_exp_bert",
+      "p_bert",
+      "idst_bert_pr2",
+      "bm25tuned_p",
+      "bm25tuned_ax_p",
+      "idst_bert_p1",
+      "TUW19-p1-f",
+      "srchvrs_ps_run2",
+      "idst_bert_p3",
+      "bm25tuned_rm3_p",
+      "TUW19-p1-re",
+      "runid2",
+      "srchvrs_ps_run1",
+      "p_exp_rm3_bert"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.7,
+    "pool_runs": [
+      "p_exp_bert",
+      "TUA1-1",
+      "TUW19-p1-re",
+      "runid3",
+      "ICT-BERT2",
+      "idst_bert_p2",
+      "bm25base_prf_p",
+      "srchvrs_ps_run1",
+      "idst_bert_p1",
+      "UNH_exDL_bm25",
+      "bm25base_ax_p",
+      "TUW19-p1-f",
+      "UNH_bm25",
+      "bm25base_p",
+      "bm25tuned_p",
+      "ICT-CKNRM_B50",
+      "runid2",
+      "p_exp_rm3_bert",
+      "p_bert",
+      "TUW19-p2-f",
+      "bm25tuned_prf_p",
+      "bm25base_rm3_p",
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run2",
+      "TUW19-p3-f"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.8,
+    "pool_runs": [
+      "TUW19-p2-re",
+      "bm25tuned_rm3_p",
+      "bm25tuned_p",
+      "TUW19-p1-re",
+      "runid2",
+      "bm25tuned_ax_p",
+      "idst_bert_p3",
+      "TUA1-1",
+      "bm25tuned_prf_p",
+      "ICT-CKNRM_B50",
+      "bm25base_ax_p",
+      "p_bert",
+      "ICT-BERT2",
+      "ms_duet_passage",
+      "idst_bert_p2",
+      "UNH_exDL_bm25",
+      "TUW19-p2-f",
+      "bm25base_p",
+      "idst_bert_pr1",
+      "ICT-CKNRM_B",
+      "runid4",
+      "srchvrs_ps_run1",
+      "bm25base_prf_p",
+      "test1",
+      "runid5",
+      "p_exp_rm3_bert",
+      "bm25base_rm3_p",
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run2"
+    ]
+  },
+  {
+    "iteration": 17,
+    "rate": 0.9,
+    "pool_runs": [
+      "idst_bert_pr2",
+      "TUW19-p3-f",
+      "p_exp_rm3_bert",
+      "TUW19-p2-f",
+      "p_bert",
+      "bm25tuned_ax_p",
+      "bm25base_rm3_p",
+      "TUA1-1",
+      "bm25tuned_prf_p",
+      "ICT-BERT2",
+      "srchvrs_ps_run3",
+      "runid2",
+      "p_exp_bert",
+      "TUW19-p3-re",
+      "idst_bert_p2",
+      "TUW19-p2-re",
+      "bm25base_ax_p",
+      "runid5",
+      "UNH_bm25",
+      "idst_bert_p1",
+      "bm25tuned_rm3_p",
+      "test1",
+      "runid4",
+      "ICT-CKNRM_B50",
+      "idst_bert_p3",
+      "TUW19-p1-f",
+      "bm25tuned_p",
+      "UNH_exDL_bm25",
+      "srchvrs_ps_run1",
+      "ICT-CKNRM_B",
+      "bm25base_prf_p",
+      "bm25base_p",
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.03,
+    "pool_runs": [
+      "runid3"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.04,
+    "pool_runs": [
+      "srchvrs_ps_run3"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.05,
+    "pool_runs": [
+      "idst_bert_pr1"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.1,
+    "pool_runs": [
+      "runid5",
+      "bm25tuned_ax_p",
+      "TUW19-p1-re"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.2,
+    "pool_runs": [
+      "TUW19-p3-f",
+      "p_exp_rm3_bert",
+      "bm25base_prf_p",
+      "ICT-CKNRM_B50",
+      "TUA1-1",
+      "bm25tuned_rm3_p",
+      "ms_duet_passage"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.3,
+    "pool_runs": [
+      "TUW19-p3-f",
+      "ICT-CKNRM_B",
+      "p_exp_bert",
+      "runid2",
+      "srchvrs_ps_run2",
+      "UNH_bm25",
+      "TUW19-p3-re",
+      "idst_bert_p1",
+      "TUW19-p1-re",
+      "p_bert",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.4,
+    "pool_runs": [
+      "TUW19-p1-f",
+      "runid2",
+      "bm25tuned_p",
+      "bm25tuned_ax_p",
+      "bm25tuned_prf_p",
+      "UNH_exDL_bm25",
+      "runid3",
+      "bm25base_rm3_p",
+      "runid4",
+      "bm25base_prf_p",
+      "srchvrs_ps_run1",
+      "TUW19-p2-f",
+      "idst_bert_p2",
+      "bm25base_p"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.5,
+    "pool_runs": [
+      "srchvrs_ps_run3",
+      "UNH_bm25",
+      "TUW19-p2-f",
+      "ICT-CKNRM_B50",
+      "idst_bert_p2",
+      "p_exp_rm3_bert",
+      "idst_bert_pr1",
+      "ICT-BERT2",
+      "bm25base_rm3_p",
+      "runid5",
+      "bm25base_p",
+      "runid3",
+      "p_exp_bert",
+      "runid2",
+      "idst_bert_pr2",
+      "TUW19-p2-re",
+      "TUA1-1",
+      "bm25base_prf_p"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.6,
+    "pool_runs": [
+      "idst_bert_p3",
+      "TUW19-p3-re",
+      "idst_bert_p2",
+      "bm25base_ax_p",
+      "bm25tuned_prf_p",
+      "srchvrs_ps_run1",
+      "runid3",
+      "p_exp_rm3_bert",
+      "ms_duet_passage",
+      "bm25base_rm3_p",
+      "ICT-CKNRM_B50",
+      "test1",
+      "p_bert",
+      "p_exp_bert",
+      "UNH_exDL_bm25",
+      "bm25base_p",
+      "TUW19-p1-re",
+      "srchvrs_ps_run2",
+      "UNH_bm25",
+      "runid2",
+      "TUW19-p2-f",
+      "idst_bert_pr1"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.7,
+    "pool_runs": [
+      "idst_bert_pr2",
+      "bm25tuned_p",
+      "test1",
+      "p_exp_rm3_bert",
+      "bm25base_p",
+      "idst_bert_p3",
+      "TUA1-1",
+      "TUW19-p3-f",
+      "ms_duet_passage",
+      "TUW19-p1-re",
+      "UNH_bm25",
+      "UNH_exDL_bm25",
+      "TUW19-p2-f",
+      "runid5",
+      "bm25base_rm3_p",
+      "ICT-BERT2",
+      "bm25tuned_rm3_p",
+      "runid2",
+      "runid3",
+      "p_exp_bert",
+      "srchvrs_ps_run3",
+      "TUW19-p2-re",
+      "ICT-CKNRM_B",
+      "bm25base_prf_p",
+      "idst_bert_p2"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.8,
+    "pool_runs": [
+      "TUA1-1",
+      "bm25base_prf_p",
+      "srchvrs_ps_run3",
+      "srchvrs_ps_run1",
+      "runid4",
+      "idst_bert_p3",
+      "idst_bert_p1",
+      "srchvrs_ps_run2",
+      "ICT-BERT2",
+      "UNH_exDL_bm25",
+      "p_exp_bert",
+      "TUW19-p2-re",
+      "bm25tuned_ax_p",
+      "idst_bert_p2",
+      "runid3",
+      "ms_duet_passage",
+      "bm25base_rm3_p",
+      "TUW19-p3-f",
+      "TUW19-p2-f",
+      "runid5",
+      "p_exp_rm3_bert",
+      "runid2",
+      "ICT-CKNRM_B50",
+      "TUW19-p1-re",
+      "TUW19-p1-f",
+      "p_bert",
+      "bm25tuned_rm3_p",
+      "UNH_bm25",
+      "idst_bert_pr1"
+    ]
+  },
+  {
+    "iteration": 18,
+    "rate": 0.9,
+    "pool_runs": [
+      "TUW19-p1-f",
+      "UNH_exDL_bm25",
+      "TUW19-p2-re",
+      "ms_duet_passage",
+      "idst_bert_p1",
+      "TUW19-p2-f",
+      "TUA1-1",
+      "UNH_bm25",
+      "ICT-CKNRM_B50",
+      "bm25base_prf_p",
+      "bm25base_ax_p",
+      "bm25tuned_p",
+      "runid5",
+      "runid4",
+      "TUW19-p1-re",
+      "TUW19-p3-re",
+      "bm25base_rm3_p",
+      "ICT-BERT2",
+      "bm25tuned_prf_p",
+      "bm25tuned_ax_p",
+      "srchvrs_ps_run3",
+      "runid3",
+      "p_exp_bert",
+      "ICT-CKNRM_B",
+      "runid2",
+      "TUW19-p3-f",
+      "srchvrs_ps_run2",
+      "srchvrs_ps_run1",
+      "p_bert",
+      "idst_bert_p3",
+      "idst_bert_pr1",
+      "idst_bert_pr2",
+      "idst_bert_p2"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.03,
+    "pool_runs": [
+      "runid4"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.04,
+    "pool_runs": [
+      "p_bert"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.05,
+    "pool_runs": [
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.1,
+    "pool_runs": [
+      "test1",
+      "ms_duet_passage",
+      "bm25tuned_p"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.2,
+    "pool_runs": [
+      "test1",
+      "TUW19-p3-f",
+      "runid2",
+      "ms_duet_passage",
+      "p_exp_bert",
+      "runid3",
+      "idst_bert_p3"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.3,
+    "pool_runs": [
+      "UNH_bm25",
+      "TUW19-p1-re",
+      "TUW19-p3-re",
+      "TUW19-p3-f",
+      "idst_bert_p3",
+      "srchvrs_ps_run3",
+      "idst_bert_pr1",
+      "bm25tuned_rm3_p",
+      "runid2",
+      "srchvrs_ps_run1",
+      "ICT-CKNRM_B"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.4,
+    "pool_runs": [
+      "TUW19-p2-re",
+      "srchvrs_ps_run3",
+      "runid2",
+      "TUW19-p3-re",
+      "bm25base_prf_p",
+      "ICT-CKNRM_B",
+      "ICT-BERT2",
+      "bm25base_ax_p",
+      "UNH_bm25",
+      "bm25tuned_ax_p",
+      "p_exp_bert",
+      "p_bert",
+      "srchvrs_ps_run1",
+      "TUA1-1"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.5,
+    "pool_runs": [
+      "ICT-CKNRM_B",
+      "bm25base_rm3_p",
+      "ICT-CKNRM_B50",
+      "UNH_bm25",
+      "bm25tuned_ax_p",
+      "runid5",
+      "TUW19-p3-f",
+      "ms_duet_passage",
+      "runid4",
+      "ICT-BERT2",
+      "TUW19-p1-re",
+      "bm25base_ax_p",
+      "p_bert",
+      "UNH_exDL_bm25",
+      "idst_bert_pr2",
+      "p_exp_rm3_bert",
+      "bm25tuned_rm3_p",
+      "TUW19-p1-f"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.6,
+    "pool_runs": [
+      "TUW19-p1-f",
+      "TUW19-p2-re",
+      "TUW19-p1-re",
+      "ms_duet_passage",
+      "bm25tuned_rm3_p",
+      "srchvrs_ps_run1",
+      "bm25base_p",
+      "p_exp_rm3_bert",
+      "runid2",
+      "test1",
+      "TUW19-p3-re",
+      "idst_bert_pr2",
+      "idst_bert_p2",
+      "bm25base_rm3_p",
+      "ICT-BERT2",
+      "bm25tuned_p",
+      "bm25tuned_prf_p",
+      "p_exp_bert",
+      "TUA1-1",
+      "ICT-CKNRM_B",
+      "srchvrs_ps_run2",
+      "srchvrs_ps_run3"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.7,
+    "pool_runs": [
+      "TUW19-p1-re",
+      "idst_bert_p3",
+      "ICT-CKNRM_B",
+      "runid2",
+      "UNH_exDL_bm25",
+      "ms_duet_passage",
+      "srchvrs_ps_run1",
+      "TUW19-p3-f",
+      "TUW19-p2-re",
+      "p_exp_rm3_bert",
+      "ICT-CKNRM_B50",
+      "runid5",
+      "TUW19-p3-re",
+      "bm25tuned_prf_p",
+      "TUW19-p1-f",
+      "idst_bert_p1",
+      "bm25tuned_rm3_p",
+      "idst_bert_p2",
+      "srchvrs_ps_run2",
+      "idst_bert_pr2",
+      "test1",
+      "ICT-BERT2",
+      "bm25base_ax_p",
+      "bm25base_prf_p",
+      "bm25tuned_ax_p"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.8,
+    "pool_runs": [
+      "bm25base_rm3_p",
+      "ICT-BERT2",
+      "idst_bert_p3",
+      "srchvrs_ps_run2",
+      "test1",
+      "p_exp_bert",
+      "bm25base_p",
+      "bm25base_ax_p",
+      "idst_bert_p1",
+      "bm25tuned_rm3_p",
+      "UNH_exDL_bm25",
+      "TUW19-p1-re",
+      "runid3",
+      "srchvrs_ps_run3",
+      "TUA1-1",
+      "bm25tuned_p",
+      "TUW19-p3-re",
+      "TUW19-p2-f",
+      "TUW19-p1-f",
+      "idst_bert_pr2",
+      "p_exp_rm3_bert",
+      "runid4",
+      "ms_duet_passage",
+      "idst_bert_pr1",
+      "ICT-CKNRM_B",
+      "ICT-CKNRM_B50",
+      "p_bert",
+      "TUW19-p2-re",
+      "srchvrs_ps_run1"
+    ]
+  },
+  {
+    "iteration": 19,
+    "rate": 0.9,
+    "pool_runs": [
+      "runid2",
+      "bm25tuned_p",
+      "runid3",
+      "bm25base_ax_p",
+      "ICT-CKNRM_B50",
+      "idst_bert_pr1",
+      "bm25base_prf_p",
+      "TUW19-p2-re",
+      "srchvrs_ps_run3",
+      "bm25base_rm3_p",
+      "idst_bert_p3",
+      "p_exp_rm3_bert",
+      "TUA1-1",
+      "test1",
+      "bm25tuned_ax_p",
+      "runid5",
+      "ICT-BERT2",
+      "idst_bert_p2",
+      "UNH_exDL_bm25",
+      "bm25tuned_rm3_p",
+      "TUW19-p3-re",
+      "TUW19-p1-f",
+      "srchvrs_ps_run2",
+      "TUW19-p2-f",
+      "bm25base_p",
+      "runid4",
+      "idst_bert_p1",
+      "TUW19-p1-re",
+      "TUW19-p3-f",
+      "p_bert",
+      "bm25tuned_prf_p",
+      "ms_duet_passage",
+      "srchvrs_ps_run1"
+    ]
+  }
+]

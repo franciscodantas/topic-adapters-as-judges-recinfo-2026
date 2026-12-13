@@ -4,6 +4,9 @@ Esta pasta reúne o código, as predições e os resultados da reprodução de *
 
 ## Estrutura
 
+A apresentação está disponível em [PowerPoint](apresentacao-reproducao.pptx)
+e [PDF](apresentacao-reproducao.pdf).
+
 | Pasta | Conteúdo |
 |---|---|
 | [scripts/](scripts/) | Preparação de dados, treinamento, filas em PowerShell e geração da figura. `scripts/original/train.py` é a cópia do código dos autores usada pelo script de treino. |
@@ -40,7 +43,63 @@ O exemplo abaixo usa o PyTorch com CUDA configurado em `.venv/cuda-cu126`. A seg
 
 O modo corrigido usa microlotes de 4 e acumulação de 16. A perda é normalizada pela soma dos pesos dos exemplos de cada atualização, inclusive quando o grupo está incompleto. O script confere a divisão contra as predições da rodada anterior. `rodar_normalizacao_64.ps1` e `rodar_normalizacao_restante.ps1` retomam as filas corrigidas e pulam os tópicos que já têm métricas salvas. Os scripts `rodar_figura3_dl20.ps1` e `rodar_figura3_dl19.ps1` correspondem às filas da rodada anterior.
 
-### Recalcular as Tabelas 3 e 4
+### Recalcular as Tabelas 3 e 4 com as submissões do DL20
+
+Os comandos abaixo baixam o espelho das 59 submissões de passagens,
+conferem a lista de identificadores do NIST e recalculam as correlações
+e os testes com as predições publicadas. A execução usa a CPU.
+
+```powershell
+& ".\.venv\Scripts\python.exe" -X utf8 ".\reprodução\scripts\baixar_runs_dl20.py"
+& ".\.venv\Scripts\python.exe" -X utf8 ".\reprodução\scripts\recalcular_tabelas_dl20.py"
+```
+
+O manifesto de download fica em `data/external/dl20-passages-runs-oficiais/`.
+Na auditoria, os 59 escores de nDCG@10 com julgamentos graduados
+coincidiram com os valores da Tabela 5 do relatório do TREC DL20 a
+quatro casas decimais. Os MD5 dos arquivos compactados e dos conteúdos
+descompactados diferiram dos publicados pelo NIST. Cinco coincidiram
+após normalizar os separadores para um espaço e as quebras de linha
+para LF. [Espelho das submissões](https://github.com/Parry-Parry/sigir25-annotation/tree/main/runs/trec-dl-2020) · [Relatório do TREC DL20](https://bhaskar-mitra.github.io/files/OVERVIEW.DL_2020.pdf)
+
+O recálculo do artigo usa julgamentos binários, como no notebook dos
+autores. Na precisão exibida no artigo, coincidiram as 200 correlações
+médias, os 200 intervalos de confiança e os 25 valores de α da
+Tabela 3, além dos 32 valores de p da Tabela 4. Cada teste usou
+54 consultas pareadas. Os CSVs com a comparação célula a célula
+ficam em [resultados/tabelas-dl20/](resultados/tabelas-dl20/).
+
+### Gerar os painéis DL19 e DL20 da Figura 4
+
+```powershell
+& ".\.venv\Scripts\python.exe" -X utf8 ".\reprodução\scripts\baixar_runs_dl20.py" --ano 19
+& ".\.venv\Scripts\python.exe" -X utf8 ".\reprodução\scripts\baixar_runs_dl20.py" --ano 20
+& ".\.venv\Scripts\python.exe" -X utf8 ".\reprodução\scripts\reproduzir_figura4_trecdl.py"
+```
+
+O script usa as taxas de subamostragem do código publicado, os 100
+primeiros resultados das submissões sorteadas e 20 repetições com a
+semente local 159410123. A correlação de Spearman compara a ordenação
+por nDCG médio das submissões que ficaram fora do pool, nas profundidades
+5, 10 e 50. As faixas mostram intervalos de 95% por bootstrap das
+repetições. O [PDF](resultados/figura4/figura4-dl19-dl20.pdf) e os
+CSVs com as correlações e o [resumo](resultados/figura4/resumo.csv)
+ficam em `resultados/figura4/`, junto com os IDs sorteados.
+
+O DL20 usa as predições publicadas. No DL19, os Parquets publicados
+contêm zero predições para os 29 tópicos avaliados. O painel DL19
+usa as predições dos retreinos locais com a perda corrigida.
+A avaliação usa predições existentes e roda na CPU.
+
+Os IDs das 37 submissões DL19 coincidem com os do NIST. Em 36 casos,
+o nDCG@10 coincide a quatro casas decimais com a Tabela 4 do
+relatório do TREC DL19. Para `UNH_exDL_bm25`, omitida dessa tabela,
+o nDCG sem corte, o MAP e a precisão@10 coincidem a quatro casas
+decimais com o apêndice do NIST. Dois arquivos coincidem com o MD5
+do catálogo após normalizar os espaços e as quebras de linha.
+[Relatório do TREC DL19](https://arxiv.org/pdf/2003.07820) · [Apêndice do NIST](https://trec.nist.gov/pubs/trec28/appendices/deep/UNH_exDL_bm25.pdf)
+
+### Recalcular a avaliação anterior com rankings locais
 
 Abra [`notebooks/eval-trecdl-llm.ipynb`](notebooks/eval-trecdl-llm.ipynb) no JupyterLab com o kernel da `.venv`.
 
@@ -74,7 +133,7 @@ Como as submissões oficiais do DL20 estavam inacessíveis, usamos três ranking
 
 No teste pareado unilateral entre monoT5 e Qwen3-Next, obtivemos **p = 0,0267** em nDCG@10 (39 pares) e **p = 0,1006** em nDCG@50 (46 pares). Só o primeiro ficou abaixo de 0,05 antes de correção por comparações múltiplas. O teste usa mais consultas porque exige resultados dos dois juízes, enquanto a tabela também exige a correlação do baseline. Os testes locais que incluem GPT-4o e outras configurações do Qwen3 estão no [resumo dos resultados](resultados/resultados-finais.json).
 
-Assim, a concordância com os rótulos humanos foi reproduzida a partir das predições publicadas. Os valores de Spearman e dos testes pareados acima são da avaliação local. A reprodução dos valores publicados de ranking e significância depende das submissões oficiais ou dos escores intermediários. A correção da perda nos retreinos da Figura 3 não altera estas tabelas.
+Assim, a concordância com os rótulos humanos foi reproduzida a partir das predições publicadas. Os valores de Spearman e dos testes pareados acima registram a avaliação anterior, com rankings locais. O recálculo com as submissões do DL20 tem resultados próprios em `resultados/tabelas-dl20/`. A correção da perda nos retreinos da Figura 3 não altera essas tabelas.
 
 ## Diferenças e resultados pendentes
 
@@ -82,9 +141,9 @@ Assim, a concordância com os rótulos humanos foi reproduzida a partir das pred
 |---|---|
 | **Figura 2** | Pendente. Retreinar no Robust04 com divisão 80/20 exige os textos dos TREC Disks 4 e 5. Os logs originais de teste permitiriam reconstruir os boxplots. |
 | **Figura 3** | DL19 e DL20 retreinados para 64, 128, 192 e 256 exemplos solicitados. Robust04 recalculado a partir das predições publicadas. O retreino do Robust04 depende do corpus, e a divergência de precisão com a figura publicada permanece. |
-| **Figura 4** | Pendente. A subamostragem depende das submissões oficiais de Robust04, DL19 e DL20 ou dos resultados intermediários da avaliação original. |
-| **Tabela 3** | O α foi recalculado com as predições publicadas. As correlações com os três rankings locais são uma avaliação adaptada. Os valores exatos publicados exigem as submissões originais do DL20 ou seus escores intermediários. |
-| **Tabela 4** | Os testes pareados foram calculados para os rankings locais. Os testes publicados dependem dos escores das submissões originais do DL20. |
+| **Figura 4** | DL20 recalculado com as predições publicadas e DL19 avaliado com as predições dos retreinos locais. O painel Robust04 depende das submissões ou dos escores intermediários. |
+| **Tabela 3** | O α foi recalculado com as predições publicadas. As correlações com as submissões do DL20 estão em `resultados/tabelas-dl20/tabela3.csv`. |
+| **Tabela 4** | Os testes pareados com as submissões do DL20 estão em `resultados/tabelas-dl20/tabela4.csv`. |
 
 Na Figura 3, os tamanhos no eixo são **solicitados**. A tabela por tópico registra o total efetivo quando a cota de negativos não pôde ser preenchida. Os retreinos locais usam documentos únicos e uma divisão fixa entre treino e teste. Em 24 tópicos do DL20 no lote de 192, a rodada corrigida também passou a usar workers persistentes.
 
